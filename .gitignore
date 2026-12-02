@@ -1,0 +1,5 @@
+__pycache__/
+esphome-yaml/
+esphome-yaml-test/
+secrets.yaml
+*.pyc

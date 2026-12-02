@@ -1,0 +1,544 @@
+"""Map a Tasmota device's effective pin configuration to an ESPHome YAML config.
+
+Inputs come from three Tasmota namespaces, all normalized to `Comp`:
+  GPI8_*   - legacy 8-bit names used by the built-in module tables
+             (tasmota_modules.MODULES)
+  GPIO_*   - UserSelectablePins enum names; template/GPIO JSON values decode
+             as PIN_ENUM[num // 32] with instance num % 32 + 1
+  display  - names returned by the device's own GPIOs command, e.g. "Relay_i2"
+
+Only pins actually in use are emitted; everything else lands in comments.
+"""
+import re
+from dataclasses import dataclass, field
+
+from tasmota_modules import MODULES, PIN_ENUM
+
+USER, NONE = "user", "none"
+
+
+@dataclass
+class Comp:
+    family: str          # relay, button, switch, led, ledlink, pwm, counter,
+                         # buzzer, dht, dsb, i2c, adc, ir, uart, energy,
+                         # ws2812, input, output, rotary, deepsleep, spi,
+                         # other, user, none
+    index: int = 1
+    inv: bool = False
+    np: bool = False     # no pull-up
+    sub: str = ""        # uart/energy kind (tuya, cse7766, sel, cf1, ...)
+    raw: str = ""        # original tasmota name for comments
+
+
+def _mods(mods):
+    mods = mods or ""
+    return "INV" in mods, "NP" in mods
+
+
+# base name (without index/mods) -> family
+_BASE = {
+    "KEY": "button", "SWT": "switch", "REL": "relay", "LED": "led",
+    "LEDLNK": "ledlink", "CNTR": "counter", "PWM": "pwm",
+    "BUZZER": "buzzer", "LEDLNKI": "ledlink",
+    "DHT11": "dht", "DHT21": "dht", "DHT22": "dht", "AM2301": "dht",
+    "SI7021": "dht", "DHT11_OUT": "dht", "DHT22_OUT": "dht",
+    "DSB": "dsb", "DSB_OUT": "dsb", "DS18B20": "dsb", "DS18B20_O": "dsb",
+    "I2C_SCL": "i2c", "I2C_SDA": "i2c",
+    "IRSEND": "irsend", "IRRECV": "irrecv",
+    "ADC_JOY": "adc", "ADC_INPUT": "adc", "ADC_PH": "adc", "ADC_TEMP": "adc",
+    "ADC_LIGHT": "adc", "ADC_MQ": "adc", "ADC_RANGE": "adc",
+    "ADC_CT_POWER": "adc", "ADC_VOLTAGE": "adc", "ADC_CURRENT": "adc",
+    "WS2812": "ws2812", "WS2812X": "ws2812",
+    "INPUT": "input", "INTERRUPT": "input",
+    "OUTPUT_HI": "output", "OUTPUT_LO": "output",
+    "ROT1A": "rotary", "ROT1B": "rotary",
+    "DEEPSLEEP": "deepsleep",
+    "USER": "user", "NONE": "none",
+    "SPI_MISO": "spi", "SPI_MOSI": "spi", "SPI_CLK": "spi", "SPI_CS": "spi",
+    "SPI_DC": "spi", "SPI_CS1": "spi", "SPI_CS2": "spi",
+    "SSPI_MISO": "spi", "SSPI_MOSI": "spi", "SSPI_SCLK": "spi",
+    "SSPI_CS": "spi", "SSPI_DC": "spi",
+    "SPI1_MISO": "spi", "SPI1_MOSI": "spi", "SPI1_CLK": "spi",
+    "SPI1_CS": "spi", "SPI1_DC": "spi",
+    "BACKLIGHT": "backlight", "DISPLAY_RESET": "other",
+    "OLED_RESET": "other",
+}
+
+# GPI8/GPIO name -> (uart family, which pin). Anything with a serial pin gets
+# a uart block; Tuya's two pins also trigger the `tuya:` platform hint.
+_UART = {
+    "TXD": "serial", "RXD": "serial",
+    "TUYA_TX": "tuya", "TUYA_RX": "tuya",
+    "CSE7766_TX": "cse7766", "CSE7766_RX": "cse7766",
+    "PZEM0XX_TX": "pzem", "PZEM004_RX": "pzem", "PZEM016_RX": "pzem",
+    "PZEM017_RX": "pzem",
+    "SBR_TX": "serial_bridge", "SBR_RX": "serial_bridge",
+    "MHZ_TXD": "mhz19", "MHZ_RXD": "mhz19",
+    "SDS0X1_TX": "sds011", "SDS0X1_RX": "sds011",
+    "SDM120_TX": "sdm", "SDM120_RX": "sdm",
+    "SDM630_TX": "sdm", "SDM630_RX": "sdm",
+    "SAIR_TX": "senseair", "SAIR_RX": "senseair",
+    "BL0940_RX": "bl0940",
+    "ADE7953_RX": "ade7953", "ADE7953_TX": "ade7953",
+    "ZIGBEE_TX": "zigbee", "ZIGBEE_RX": "zigbee", "ZIGBEE_RST": "zigbee",
+}
+
+_ENERGY = {
+    "NRG_SEL": "sel", "NRG_SEL_INV": "sel_inv", "NRG_CF1": "cf1",
+    "HLW_CF": "cf", "HJL_CF": "cf_bl0937",
+    "ADE7953_IRQ": "ade_irq",
+}
+
+
+def norm_name(name):
+    """GPI8_KEY1_INV / GPIO_REL1 / GPI8_LEDLNK / bare enum names -> Comp."""
+    raw = name
+    n = re.sub(r"^(GPI8|GPIO)_", "", name)
+    if n in _ENERGY:                      # check before mod-strip: NRG_SEL_INV
+        return Comp("energy", 1, "INV" in n, False, _ENERGY[n], raw)
+    if n in _UART:
+        return Comp("uart", 1, False, False, _UART[n], raw)
+    m = re.match(r"(.*?)(_INV_NP|_INV_PD|_INV_BI|_BI_INV|_INV|_NP|_PD|_BI|_TC|_O\b.*)$", n)
+    mods = ""
+    if m:
+        n, mods = m.group(1), m.group(2)
+    inv, np_ = _mods(mods)
+    # trailing instance digit: REL2, KEY3, SWT8, ROT2A ...
+    mm = re.match(r"^([A-Za-z0-9_]*?)(\d+)([AB]?)$", n)
+    idx = 1
+    base = n
+    if mm and (mm.group(1) + mm.group(2)) not in _BASE:
+        base, idx = mm.group(1), int(mm.group(2))
+        if mm.group(3):
+            base += mm.group(3)  # ROT1A/ROT1B style A/B suffix
+    if base in _UART:
+        return Comp("uart", idx, inv, np_, _UART[base], raw)
+    if base in _ENERGY:
+        return Comp("energy", idx, inv, np_, _ENERGY[base], raw)
+    fam = _BASE.get(base, "other")
+    return Comp(fam, idx, inv, np_, "", raw)
+
+
+def norm_display(name):
+    """Device GPIOs/GPIO display names: 'Relay_i2', 'Switch3', 'BL0937 CF',
+    'LedLink', 'Button_n1' -> Comp."""
+    raw = name
+    m = re.match(r"^(.*?)(\d+)$", name.strip())
+    idx = int(m.group(2)) if m else 1
+    base = (m.group(1) if m else name).strip()
+    inv = "_i" in base or base.endswith("i")
+    np_ = "_n" in base
+    b = re.sub(r"_[in]+.*$", "", base).replace(" ", "_").upper()
+    keymap = {
+        "BUTTON": "KEY", "SWITCH": "SWT", "RELAY": "REL", "LED": "LED",
+        "LEDLINK": "LEDLNK", "COUNTER": "CNTR", "PWM": "PWM",
+        "BUZZER": "BUZZER", "OPTION": "USER", "USER": "USER", "NONE": "NONE",
+        "I2C_SCL": "I2C_SCL", "I2C_SDA": "I2C_SDA", "IR_RECV": "IRRECV",
+        "IRSEND": "IRSEND", "DS18B20": "DSB", "DS18B20_O": "DSB",
+        "DHT11": "DHT11", "DHT22": "DHT22", "DHT21": "DHT21",
+        "AM2301": "DHT22", "SI7021": "SI7021",
+        "ADC_INPUT": "ADC_INPUT", "ADC_JOY": "ADC_JOY",
+        "ADC_TEMP": "ADC_TEMP", "ADC_LIGHT": "ADC_LIGHT", "ADC_PH": "ADC_PH",
+        "ADC_CT_POWER": "ADC_CT_POWER", "ADC_VOLTAGE": "ADC_VOLTAGE",
+        "ADC_CURRENT": "ADC_CURRENT",
+        "OUTPUT_HI": "OUTPUT_HI", "OUTPUT_LO": "OUTPUT_LO",
+        "INPUT": "INPUT", "INTERRUPT": "INTERRUPT",
+        "ROTARY_A": "ROT1A", "ROTARY_B": "ROT1B",
+        "DEEPSLEEP": "DEEPSLEEP",
+        "WS2812": "WS2812", "WS2812X": "WS2812",
+        "SERIAL_TX": "TXD", "SERIAL_RX": "RXD",
+        "TUYA_TX": "TUYA_TX", "TUYA_RX": "TUYA_RX",
+        "CSE7766_TX": "CSE7766_TX", "CSE7766_RX": "CSE7766_RX",
+        "BL0937_CF": "HJL_CF", "HLW8012_SEL": "NRG_SEL",
+        "HLW8012_CF1": "NRG_CF1", "HLW8012_CF": "HLW_CF",
+        "CSE7761_TX": "ADE7953_TX", "CSE7761_RX": "ADE7953_RX",
+        "SPI_MISO": "SPI_MISO", "SPI_MOSI": "SPI_MOSI", "SPI_CLK": "SPI_CLK",
+        "SPI_CS": "SPI_CS", "SPI_DC": "SPI_DC",
+        "BACKLIGHT": "BACKLIGHT",
+    }
+    kk = keymap.get(b, b)
+    if kk in _UART:
+        return Comp("uart", idx, inv, np_, _UART[kk], raw)
+    if kk in _ENERGY:
+        return Comp("energy", idx, inv, np_, _ENERGY[kk], raw)
+    return Comp(_BASE.get(kk, "other"), idx, inv, np_, "", raw)
+
+
+def norm_json(num, pin_enum=PIN_ENUM):
+    """Template/GPIO JSON number -> Comp via PIN_ENUM (or raw '?' if out of range)."""
+    if num == 0:
+        return Comp("none", raw="None")
+    if num == 1:
+        return Comp("user", raw="User")
+    base, inst = num // 32, num % 32 + 1
+    if base >= len(pin_enum):
+        return Comp("other", inst, raw=f"gpio#{num}")
+    c = norm_name(pin_enum[base])
+    c.index = inst
+    return c
+
+
+# template GPIO[] slot -> real GPIO number (14 user slots + ADC0)
+SLOTS = [0, 1, 2, 3, 4, 5, 9, 10, 12, 13, 14, 15, 16, -1]
+
+
+def _slug(s):
+    s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+    return s or "device"
+
+
+def _pin(n):
+    return "A0" if n in (-1, 17) else f"GPIO{n}"
+
+
+# ---------------------------------------------------------------- YAML emit
+
+def _board_block(hw, flash_kb):
+    """(platform_name, lines) from StatusFWR.Hardware + StatusMEM.FlashSize."""
+    hw = (hw or "").upper()
+    if "ESP32-C3" in hw:
+        return "esp32", ["esp32:", "  board: esp32-c3-devkitm-1", "  variant: esp32c3"]
+    if "ESP32-S2" in hw:
+        return "esp32", ["esp32:", "  board: esp32-s2-saola-1", "  variant: esp32s2"]
+    if "ESP32-S3" in hw:
+        return "esp32", ["esp32:", "  board: esp32-s3-devkitc-1", "  variant: esp32s3"]
+    if "ESP32-C2" in hw:
+        return "esp32", ["esp32:", "  board: esp32-c2-devkitm-1", "  variant: esp32c2"]
+    if "ESP32" in hw:
+        return "esp32", ["esp32:", "  board: esp32dev"]
+    board = "esp8285" if "8285" in hw else (
+        "esp01_1m" if (flash_kb or 1024) <= 1024 else "esp12e")
+    return "esp8266", ["esp8266:", f"  board: {board}", "  restore_from_flash: true"]
+
+
+def _indent(txt, n=2):
+    pad = " " * n
+    return "\n".join(pad + l if l.strip() else l for l in txt.split("\n"))
+
+
+def _pin_yaml(pin, inv=False, pullup=None):
+    """gpio pin spec -> '- platform: gpio\n    pin: {...}' inner dict lines."""
+    if not inv and not pullup:
+        return f"pin: {_pin(pin)}"
+    bits = [f"number: {_pin(pin)}"]
+    if inv:
+        bits.append("inverted: true")
+    if pullup:
+        bits += ["mode:", "  input: true", "  pullup: true"]
+    return "pin:\n" + _indent("\n".join(bits))
+
+
+def generate(info, comps, friendly_names=None):
+    """info: dict(hostname, ip, mac, version, hardware, flash_kb, module,
+    module_name, template_name, ssid, topic, device_name)
+    comps: {gpio_pin_int: Comp}  (ADC0 at key -1)
+    Returns (filename, yaml_text, warnings[])."""
+    friendly_names = friendly_names or []
+    name = _slug(info.get("hostname") or info.get("topic") or info.get("device_name", "device"))
+    fname = (info.get("device_name") or friendly_names[0] if friendly_names
+             else info.get("device_name") or name)
+    fname = str(fname).strip() or name
+    platform, board = _board_block(info.get("hardware"), info.get("flash_kb"))
+    is32 = platform == "esp32"
+    warns = []
+
+    hdr = [
+        f"# Generated by tasmota2esphome - do not edit header blindly",
+        f"#   device   : {fname} ({info.get('hostname', '?')}) @ {info.get('ip', '?')}",
+        f"#   mac      : {info.get('mac', '?')}",
+        f"#   tasmota  : {info.get('version', '?')} on {info.get('hardware', '?')}",
+        f"#   module   : {info.get('module', '?')} {info.get('module_name', '')}",
+    ]
+    if info.get("template_name"):
+        hdr.append(f"#   template : {info.get('template_name')}")
+    if info.get("ssid"):
+        hdr.append(f"#   wifi     : {info.get('ssid')}")
+    hdr.append("#   flash ESPHome onto this device via Tasmota OTA (minimal build)")
+    hdr.append("#   or serial - it will not run until flashed.")
+
+    y = ["\n".join(hdr), "", "esphome:", f"  name: {name}",
+         f"  friendly_name: \"{fname}\"", "",
+         *board, "",
+         "logger:", "", "api:", "  # encryption:", "  #   key: !secret api_key",
+         "", "ota:", "  - platform: esphome", "",
+         "wifi:", "  ssid: !secret wifi_ssid",
+         "  password: !secret wifi_password",
+         "  ap:", f"    ssid: \"{name} fallback\"",
+         "", "# captive_portal:", "# web_server:", "#   port: 80", ""]
+
+    switches, binsens, sensors, lights, outputs = [], [], [], [], []
+    extra_top = []          # i2c, uart, spi, one_wire, status_led...
+    comments = []           # unmapped pins
+    uarts = {}              # uart family -> {tx, rx}
+    i2c = {}
+    spi = False
+    onewire = []
+    dht_model = {"dht11": "DHT11", "dht22": "AM2302", "si7021": "SI7021"}
+
+    for pin in sorted(comps):
+        c = comps[pin]
+        p = _pin(pin)
+        fam, i = c.family, c.index
+        # FriendlyName[i] corresponds to Tasmota POWER channels = relays/PWMs
+        label = (friendly_names[i - 1].strip()
+                 if fam in ("relay", "pwm") and i - 1 < len(friendly_names)
+                 else "")
+        ent_name = label or f"{fam.replace('_', ' ').title()} {i}".replace(" 1", "")
+        if fam in ("none", "user"):
+            continue
+        if fam == "relay":
+            switches.append(
+                "  - platform: gpio\n"
+                f"    name: \"{ent_name}\"\n"
+                f"{_indent(_pin_yaml(pin, inv=c.inv), 4)}\n"
+                f"    id: relay_{i}\n"
+                "    restore_mode: RESTORE_DEFAULT_ON")
+        elif fam in ("button", "switch"):
+            pullup = not c.np
+            inv = not c.inv  # buttons/switches are active-low unless _i
+            binsens.append(
+                "  - platform: gpio\n"
+                f"    name: \"{ent_name}\"\n"
+                f"{_indent(_pin_yaml(pin, inv=inv, pullup=pullup), 4)}")
+        elif fam == "ledlink":
+            extra_top.append(
+                "status_led:\n"
+                f"{_indent(_pin_yaml(pin, inv=c.inv), 2)}")
+        elif fam == "led":
+            oid = f"led_{i}"
+            outputs.append(
+                "  - platform: gpio\n"
+                f"    id: {oid}\n"
+                f"{_indent(_pin_yaml(pin, inv=c.inv), 4)}")
+            lights.append(
+                "  - platform: binary\n"
+                f"    name: \"{ent_name}\"\n"
+                f"    output: {oid}")
+        elif fam == "pwm":
+            plat = "ledc" if is32 else "esp8266_pwm"
+            if c.inv:
+                comments.append(f"# GPIO{pin}: PWM_i{i} - inverted PWM; use "
+                                f"output.inverted or a transistor stage")
+            lights.append(
+                f"  - platform: {plat}\n"
+                f"    name: \"{ent_name}\"\n"
+                f"    pin: {p}")
+        elif fam == "counter":
+            sensors.append(
+                "  - platform: pulse_counter\n"
+                f"    name: \"{ent_name}\"\n"
+                f"{_indent(_pin_yaml(pin, pullup=not c.np), 4)}\n"
+                "    update_interval: 60s\n"
+                "    count_mode:\n"
+                "      rising_edge: DISABLE\n"
+                "      falling_edge: INCREMENT")
+        elif fam == "buzzer":
+            switches.append(
+                "  - platform: gpio\n"
+                f"    name: \"{ent_name}\"\n"
+                f"{_indent(_pin_yaml(pin, inv=c.inv), 4)}\n"
+                f"    id: buzzer")
+            comments.append(f"# GPIO{pin}: buzzer - for melodies add the rtttl platform")
+        elif fam == "dht":
+            model = dht_model.get(c.raw.lower().split()[0]
+                                  .replace("gpi8_", "").replace("gpio_", ""),
+                                  "DHT22")
+            sensors.append(
+                "  - platform: dht\n"
+                f"    model: {model}\n"
+                f"    pin: {p}\n"
+                "    temperature:\n"
+                f"      name: \"{ent_name} Temperature\"\n"
+                "    humidity:\n"
+                f"      name: \"{ent_name} Humidity\"\n"
+                "    update_interval: 60s")
+        elif fam == "dsb":
+            onewire.append(pin)
+            sensors.append(
+                "  - platform: dallas_temp\n"
+                f"    name: \"{ent_name}\"\n"
+                "    one_wire_id: ow_0  # first/only sensor")
+        elif fam == "i2c":
+            i2c["sda" if "SDA" in c.raw.upper() else "scl"] = p
+        elif fam == "adc":
+            sensors.append(
+                "  - platform: adc\n"
+                f"    name: \"{ent_name}\"\n"
+                "    pin: A0\n"
+                "    update_interval: 60s")
+        elif fam == "irsend":
+            extra_top.append(
+                "remote_transmitter:\n"
+                f"  pin: {p}\n"
+                "  carrier_duty_percent: 50%")
+        elif fam == "irrecv":
+            extra_top.append(
+                "remote_receiver:\n"
+                f"  pin: {p}\n"
+                "  dump: all")
+        elif fam == "uart":
+            u = uarts.setdefault(c.sub or "serial", {})
+            u["tx" if "TX" in c.raw.upper() else "rx"] = p
+        elif fam == "energy":
+            energy = uarts.setdefault("__energy", {})
+            energy[c.sub or "cf"] = p
+        elif fam == "ws2812":
+            if is32:
+                lights.append(
+                    "  - platform: esp32_rmt_led_strip\n"
+                    f"    name: \"{ent_name}\"\n"
+                    f"    pin: {p}\n"
+                    "    chipset: ws2812\n"
+                    "    num_leds: 1  # TODO set strip length")
+            else:
+                lights.append(
+                    "  - platform: neopixelbus\n"
+                    f"    name: \"{ent_name}\"\n"
+                    f"    pin: {p}\n"
+                    "    type: GRB\n"
+                    "    variant: WS2812\n"
+                    "    num_leds: 1  # TODO set strip length\n"
+                    "    method: BIT_BANG  # or ESP8266_UART1")
+        elif fam == "input":
+            binsens.append(
+                "  - platform: gpio\n"
+                f"    name: \"{ent_name}\"\n"
+                f"{_indent(_pin_yaml(pin, pullup=True), 4)}")
+        elif fam == "output":
+            switches.append(
+                "  - platform: gpio\n"
+                f"    name: \"{ent_name}\"\n"
+                f"{_indent(_pin_yaml(pin), 4)}\n"
+                f"    restore_mode: {'ALWAYS_ON' if 'HI' in c.raw else 'ALWAYS_OFF'}")
+        elif fam == "rotary":
+            extra_top.append(
+                "sensor:\n"
+                "  - platform: rotary_encoder\n"
+                f"    name: \"{ent_name}\"\n"
+                "    # TODO pin_a/pin_b - rotary needs both A and B pins")
+        elif fam == "deepsleep":
+            comments.append(f"# GPIO{pin}: DeepSleep kill pin - map to deep_sleep prevent_pin")
+        elif fam == "spi":
+            spi = True
+            comments.append(f"# GPIO{pin}: {c.raw}")
+        elif fam == "backlight":
+            switches.append(
+                "  - platform: gpio\n"
+                f"    name: \"{ent_name}\"\n"
+                f"    {_pin_yaml(pin)}")
+        else:
+            comments.append(f"# GPIO{pin}: {c.raw} - not mapped, add manually")
+
+    # ---- uart / energy blocks
+    uart_lines = []
+    for famkey, u in uarts.items():
+        if famkey == "__energy":
+            continue
+        tx = u.get("tx", "GPIO1")
+        rx = u.get("rx", "GPIO3")
+        baud = {"tuya": 9600, "cse7766": 4800, "pzem": 9600, "mhz19": 9600,
+                "sds011": 9600, "senseair": 9600, "bl0940": 4800,
+                "zigbee": 115200, "ade7953": 4800}.get(famkey, 9600)
+        uart_lines += ["uart:", f"  tx_pin: {tx}", f"  rx_pin: {rx}",
+                       f"  baud_rate: {baud}", ""]
+        if famkey == "tuya":
+            uart_lines += ["# tuya platform for the serial MCU:", "tuya:", ""]
+        elif famkey == "cse7766":
+            uart_lines += ["# energy monitoring (Sonoff S31 / Pow R2):",
+                           "# sensor:",
+                           "#   - platform: cse7766",
+                           "#     current:", "#       name: Current",
+                           "#     voltage:", "#       name: Voltage",
+                           "#     power:", "#       name: Power", ""]
+        elif famkey == "ade7953":
+            uart_lines += ["# sensor:",
+                           "#   - platform: ade7953_i2c  # or ade7953_spi", ""]
+    if "__energy" in uarts:
+        e = uarts["__energy"]
+        if "cf" in e or "cf_bl0937" in e:
+            model = "BL0937" if "cf_bl0937" in e else "HLW8012"
+            extra_top.append(
+                "# energy metering (%s) - check model + calibration:" % model)
+            sensors = [
+                "  - platform: hlw8012",
+                "    sel_pin:",
+                f"      number: {e.get('sel', e.get('sel_inv', 'GPIO?'))}",
+                "      inverted: true" if "sel_inv" in e else "      inverted: false",
+                f"    cf_pin: {e.get('cf', e.get('cf_bl0937', 'GPIO?'))}",
+                f"    cf1_pin: {e.get('cf1', 'GPIO?')}",
+                "    current:", "      name: Current",
+                "    voltage:", "      name: Voltage",
+                "    power:", "      name: Power",
+                "    update_interval: 60s",
+                "    # model: BL0937  # uncomment for BL0937 chips"] + sensors
+        else:
+            comments.append("# energy pins present but no CF pin found")
+
+    if onewire:
+        extra_top.append("one_wire:\n  - platform: gpio\n"
+                         f"    pin: {_pin(onewire[0])}")
+    if i2c:
+        extra_top.append("i2c:\n" + "\n".join(
+            f"  {k}: {v}" for k, v in i2c.items()) + "\n  scan: true")
+    if spi:
+        extra_top.append("# spi:  # TODO - SPI pins present, wire up devices")
+
+    for sec, items in (("switch", switches), ("binary_sensor", binsens),
+                       ("sensor", sensors), ("output", outputs),
+                       ("light", lights)):
+        if items:
+            y += [sec + ":", "\n".join(items), ""]
+    for blk in extra_top:
+        y += [blk, ""]
+    if uart_lines:
+        y += uart_lines + [""]
+    if comments:
+        y += ["# --- unmapped / attention ---", *comments, ""]
+    return f"{name}.yaml", "\n".join(y), warns
+
+
+def effective_pins(module_no, template_gpio, gpio_overrides):
+    """Merge: cmnd/GPIO user overrides > template GPIO[] > module table.
+
+    template_gpio is the 14-entry template array; SLOTS maps each index to
+    the real GPIO number. A slot value of 0 means 'None', 1 means 'User'
+    (fall back to the module's built-in pin for that GPIO), >1 is an
+    AGPIO-encoded component number.
+    """
+    pins = {}
+    mod = MODULES.get(module_no or -1, {})
+    mod_gpio = mod.get("gpio", {})
+
+    tmpl = {}
+    if template_gpio:
+        for i, v in enumerate(template_gpio):
+            g = SLOTS[i] if i < len(SLOTS) else i
+            tmpl[g] = v
+
+    # per-GPIO effective value: template slot if set (0..>1), else module pin
+    for g in set(mod_gpio) | set(tmpl):
+        v = tmpl.get(g, 1)  # absent template -> 'User' -> module default
+        if v == 1 or (v == 0 and g in mod_gpio and g not in tmpl):
+            v = mod_gpio.get(g)
+            if isinstance(v, str):
+                c = norm_name(v)
+            elif v is None:
+                c = None
+            else:
+                c = norm_json(v)
+        elif isinstance(v, str):        # shouldn't happen for templates
+            c = norm_name(v)
+        elif v == 0:
+            c = Comp("none", raw="None")
+        else:
+            c = norm_json(v)
+        if c is not None:
+            pins[g] = c
+    # module flag byte -> ADC0
+    if mod.get("adc0") and -1 not in pins:
+        pins[-1] = norm_name(mod["adc0"])
+    for g, c in gpio_overrides.items():
+        if c.family not in ("none", "user"):
+            pins[g] = c                  # cmnd/GPIO user assignment wins
+    return {g: c for g, c in pins.items()
+            if c.family not in ("none", "user")}
