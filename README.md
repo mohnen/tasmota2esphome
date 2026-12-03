@@ -39,8 +39,10 @@ queried over the MQTT command channel instead (`cmnd/<topic>/<cmd>` →
   On re-runs the existing `api_encryption_key` is kept so the HA
   integration isn't invalidated.
 - `esphome`/`esp8266`/`esp32` block (board guessed from `StatusMEM.FlashSize`
-  + `StatusFWR.Hardware`), `logger`, `api` (encryption enabled), `ota`,
-  `wifi` (`!secret` placeholders + `ap:` fallback), commented `web_server`.
+  + `StatusFWR.Hardware`), `logger`, `api` (encryption enabled),
+  `ota` (esphome platform + `encryption:`), `wifi` (`!secret`
+  placeholders, `min_auth_mode: WPA2`, `ap:` fallback), `captive_portal`,
+  commented `web_server`.
 - **Only the GPIOs actually in use** — taken from the device's `Template`
   (or its built-in module pin table when no custom template is set), plus
   any `GPIO`-command overrides:

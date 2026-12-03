@@ -302,11 +302,12 @@ def generate(info, comps, friendly_names=None, api_key=None):
          *board, "",
          "logger:", "", "api:", "  encryption:",
          "    key: ${api_encryption_key}",
-         "", "ota:", "  - platform: esphome", "",
+         "", "ota:", "  - platform: esphome", "    encryption:", "",
          "wifi:", "  ssid: !secret wifi_ssid",
          "  password: !secret wifi_password",
+         "  min_auth_mode: WPA2",
          "  ap:", "    ssid: \"${device_name} fallback\"",
-         "", "# captive_portal:", "# web_server:", "#   port: 80", ""]
+         "", "captive_portal:", "# web_server:", "#   port: 80", ""]
 
     switches, binsens, sensors, lights, outputs = [], [], [], [], []
     extra_top = []          # i2c, uart, spi, one_wire, status_led...
