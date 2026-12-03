@@ -215,7 +215,7 @@ def norm_json(num, pin_enum=PIN_ENUM, gpios=None):
 SLOTS = [0, 1, 2, 3, 4, 5, 9, 10, 12, 13, 14, 15, 16, -1]
 
 
-def _slug(s):
+def slug(s):
     s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
     return s or "device"
 
@@ -261,13 +261,17 @@ def _pin_yaml(pin, inv=False, pullup=None):
     return "pin:\n" + _indent("\n".join(bits))
 
 
-def generate(info, comps, friendly_names=None):
+def generate(info, comps, friendly_names=None, api_key=None):
     """info: dict(hostname, ip, mac, version, hardware, flash_kb, module,
     module_name, template_name, ssid, topic, device_name)
     comps: {gpio_pin_int: Comp}  (ADC0 at key -1)
+    api_key: reuse an existing api.encryption key, else a fresh random one.
     Returns (filename, yaml_text, warnings[])."""
+    import base64
+    import secrets
     friendly_names = friendly_names or []
-    name = _slug(info.get("hostname") or info.get("topic") or info.get("device_name", "device"))
+    api_key = api_key or base64.b64encode(secrets.token_bytes(32)).decode()
+    name = slug(info.get("hostname") or info.get("topic") or info.get("device_name", "device"))
     fname = (info.get("device_name") or friendly_names[0] if friendly_names
              else info.get("device_name") or name)
     fname = str(fname).strip() or name
@@ -291,11 +295,13 @@ def generate(info, comps, friendly_names=None):
 
     y = ["\n".join(hdr), "",
          "substitutions:", f"  device_name: {name}",
-         f"  device_name_friendly: \"{fname}\"", "",
+         f"  device_name_friendly: \"{fname}\"",
+         f"  api_encryption_key: \"{api_key}\"", "",
          "esphome:", "  name: ${device_name}",
          "  friendly_name: ${device_name_friendly}", "",
          *board, "",
-         "logger:", "", "api:", "  # encryption:", "  #   key: !secret api_key",
+         "logger:", "", "api:", "  encryption:",
+         "    key: ${api_encryption_key}",
          "", "ota:", "  - platform: esphome", "",
          "wifi:", "  ssid: !secret wifi_ssid",
          "  password: !secret wifi_password",

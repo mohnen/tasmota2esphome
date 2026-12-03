@@ -23,6 +23,7 @@ import argparse
 import ipaddress
 import json
 import queue
+import re
 import socket
 import sys
 import time
@@ -354,8 +355,7 @@ def write_secrets(outdir, ssid):
     p.write_text(
         "# ESPHome secrets - fill in the real passwords\n"
         f"wifi_ssid: \"{ssid or 'YOUR_SSID'}\"\n"
-        "wifi_password: \"TODO\"\n"
-        "# api_key: \"\"\n", encoding="utf8")
+        "wifi_password: \"TODO\"\n", encoding="utf8")
     return p
 
 
@@ -429,8 +429,20 @@ def main():
                 if d.get("module") else None)
             if d.get("ssid"):
                 ssid = ssid or d["ssid"]
+            # keep the existing api.encryption key on re-runs so the
+            # HA integration isn't invalidated by regenerated configs
+            stem = esphome_gen.slug(
+                d.get("hostname") or d.get("topic") or d.get("device_name")
+                or "device")
+            old = outdir / f"{stem}.yaml"
+            api_key = None
+            if old.exists():
+                m = re.search(
+                    r"api_encryption_key:\s*\"?([A-Za-z0-9+/=]+)",
+                    old.read_text(encoding="utf8", errors="replace"))
+                api_key = m.group(1) if m else None
             fn, text, warns = esphome_gen.generate(
-                d, pins, d.get("friendly") or [])
+                d, pins, d.get("friendly") or [], api_key=api_key)
             path = outdir / fn
             path.write_text(text, encoding="utf8")
             used = len(pins)
