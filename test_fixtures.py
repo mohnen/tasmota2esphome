@@ -35,6 +35,25 @@ FIXTURES = [
         "friendly": ["Mülltonnen", "Schuppen"],
         "gpio_overrides": {9: g.norm_display("Switch3")},
     },
+    # 192.168.178.99 trockner - module 0 (custom SHP5 template, CSE7766
+    # energy metering over UART) - exercises the device GPIOs decode table
+    {
+        "hostname": "trockner", "ip": "192.168.178.99",
+        "mac": "DC:4F:22:9D:25:40", "version": "14.4.1(release-tasmota)",
+        "hardware": "ESP8285N08", "module": 0,
+        "module_name": "Sonoff S26R2", "ssid": "mohnen.net",
+        "topic": "trockner", "device_name": "Trockner",
+        "flash_kb": 1024, "template_name": "SHP5",
+        "template": {"NAME": "SHP5",
+                     "GPIO": [321, 3072, 320, 3104, 1, 225, 0, 0,
+                              1, 1, 224, 1, 32, 0],
+                     "FLAG": 0, "BASE": 18},
+        # excerpt of the device's own `GPIOs 1` reply
+        "gpios": {0: "None", 32: "Button", 160: "Switch", 224: "Relay",
+                  256: "Relay_i", 320: "Led_i", 5728: "Option A",
+                  3072: "CSE7766 Tx", 3104: "CSE7766 Rx"},
+        "friendly": ["Trocker-Main", "Relay 2"],
+    },
     # 192.168.178.88 roterstern - module 18 Generic
     {
         "hostname": "roterstern", "ip": "192.168.178.88",
@@ -57,7 +76,8 @@ OUT.mkdir(exist_ok=True)
 
 for d in FIXTURES:
     pins = g.effective_pins(d["module"], d["template"]["GPIO"],
-                            d.get("gpio_overrides") or {})
+                            d.get("gpio_overrides") or {},
+                            d.get("gpios"))
     print("=" * 70)
     print(d["hostname"], "module", d["module"], d.get("module_name"))
     for p, c in sorted(pins.items()):

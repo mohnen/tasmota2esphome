@@ -78,7 +78,7 @@ _UART = {
     "SDM120_TX": "sdm", "SDM120_RX": "sdm",
     "SDM630_TX": "sdm", "SDM630_RX": "sdm",
     "SAIR_TX": "senseair", "SAIR_RX": "senseair",
-    "BL0940_RX": "bl0940",
+    "BL0940_RX": "bl0940", "BL0939_RX": "bl0939", "BL0942_RX": "bl0942",
     "ADE7953_RX": "ade7953", "ADE7953_TX": "ade7953",
     "ZIGBEE_TX": "zigbee", "ZIGBEE_RX": "zigbee", "ZIGBEE_RST": "zigbee",
 }
@@ -119,61 +119,94 @@ def norm_name(name):
     return Comp(fam, idx, inv, np_, "", raw)
 
 
-def norm_display(name):
-    """Device GPIOs/GPIO display names: 'Relay_i2', 'Switch3', 'BL0937 CF',
-    'LedLink', 'Button_n1' -> Comp."""
-    raw = name
-    m = re.match(r"^(.*?)(\d+)$", name.strip())
-    idx = int(m.group(2)) if m else 1
-    base = (m.group(1) if m else name).strip()
-    inv = "_i" in base or base.endswith("i")
-    np_ = "_n" in base
-    b = re.sub(r"_[in]+.*$", "", base).replace(" ", "_").upper()
-    keymap = {
-        "BUTTON": "KEY", "SWITCH": "SWT", "RELAY": "REL", "LED": "LED",
-        "LEDLINK": "LEDLNK", "COUNTER": "CNTR", "PWM": "PWM",
-        "BUZZER": "BUZZER", "OPTION": "USER", "USER": "USER", "NONE": "NONE",
-        "I2C_SCL": "I2C_SCL", "I2C_SDA": "I2C_SDA", "IR_RECV": "IRRECV",
-        "IRSEND": "IRSEND", "DS18B20": "DSB", "DS18B20_O": "DSB",
-        "DHT11": "DHT11", "DHT22": "DHT22", "DHT21": "DHT21",
-        "AM2301": "DHT22", "SI7021": "SI7021",
-        "ADC_INPUT": "ADC_INPUT", "ADC_JOY": "ADC_JOY",
-        "ADC_TEMP": "ADC_TEMP", "ADC_LIGHT": "ADC_LIGHT", "ADC_PH": "ADC_PH",
-        "ADC_CT_POWER": "ADC_CT_POWER", "ADC_VOLTAGE": "ADC_VOLTAGE",
-        "ADC_CURRENT": "ADC_CURRENT",
-        "OUTPUT_HI": "OUTPUT_HI", "OUTPUT_LO": "OUTPUT_LO",
-        "INPUT": "INPUT", "INTERRUPT": "INTERRUPT",
-        "ROTARY_A": "ROT1A", "ROTARY_B": "ROT1B",
-        "DEEPSLEEP": "DEEPSLEEP",
-        "WS2812": "WS2812", "WS2812X": "WS2812",
-        "SERIAL_TX": "TXD", "SERIAL_RX": "RXD",
-        "TUYA_TX": "TUYA_TX", "TUYA_RX": "TUYA_RX",
-        "CSE7766_TX": "CSE7766_TX", "CSE7766_RX": "CSE7766_RX",
-        "BL0937_CF": "HJL_CF", "HLW8012_SEL": "NRG_SEL",
-        "HLW8012_CF1": "NRG_CF1", "HLW8012_CF": "HLW_CF",
-        "CSE7761_TX": "ADE7953_TX", "CSE7761_RX": "ADE7953_RX",
-        "SPI_MISO": "SPI_MISO", "SPI_MOSI": "SPI_MOSI", "SPI_CLK": "SPI_CLK",
-        "SPI_CS": "SPI_CS", "SPI_DC": "SPI_DC",
-        "BACKLIGHT": "BACKLIGHT",
-    }
-    kk = keymap.get(b, b)
+_KEYMAP = {
+    "BUTTON": "KEY", "SWITCH": "SWT", "RELAY": "REL", "LED": "LED",
+    "LEDLINK": "LEDLNK", "COUNTER": "CNTR", "PWM": "PWM",
+    "BUZZER": "BUZZER", "OPTION": "USER", "USER": "USER", "NONE": "NONE",
+    "I2C_SCL": "I2C_SCL", "I2C_SDA": "I2C_SDA", "IR_RECV": "IRRECV",
+    "IRSEND": "IRSEND", "DS18B20": "DSB", "DS18B20_O": "DSB",
+    "DHT11": "DHT11", "DHT22": "DHT22", "DHT21": "DHT21",
+    "AM2301": "DHT22", "SI7021": "SI7021",
+    "ADC_INPUT": "ADC_INPUT", "ADC_JOY": "ADC_JOY",
+    "ADC_TEMP": "ADC_TEMP", "ADC_LIGHT": "ADC_LIGHT", "ADC_PH": "ADC_PH",
+    "ADC_CT_POWER": "ADC_CT_POWER", "ADC_VOLTAGE": "ADC_VOLTAGE",
+    "ADC_CURRENT": "ADC_CURRENT", "ADC_BUTTON": "ADC_BUTTON",
+    "ADC_RANGE": "ADC_RANGE", "ADC_MQ": "ADC_MQ",
+    "OUTPUT_HI": "OUTPUT_HI", "OUTPUT_LO": "OUTPUT_LO",
+    "INPUT": "INPUT", "INTERRUPT": "INTERRUPT",
+    "ROTARY_A": "ROT1A", "ROTARY_B": "ROT1B",
+    "DEEPSLEEP": "DEEPSLEEP",
+    "WS2812": "WS2812", "WS2812X": "WS2812",
+    "SERIAL_TX": "TXD", "SERIAL_RX": "RXD",
+    "TUYA_TX": "TUYA_TX", "TUYA_RX": "TUYA_RX",
+    "CSE7766_TX": "CSE7766_TX", "CSE7766_RX": "CSE7766_RX",
+    "BL0937_CF": "HJL_CF", "HLW8012_SEL": "NRG_SEL",
+    "HLW8012_CF1": "NRG_CF1", "HLW8012_CF": "HLW_CF",
+    "HLWBL_SEL": "NRG_SEL", "HLWBL_CF1": "NRG_CF1", "HLWBL_CF": "HLW_CF",
+    "CSE7761_TX": "ADE7953_TX", "CSE7761_RX": "ADE7953_RX",
+    "SPI_MISO": "SPI_MISO", "SPI_MOSI": "SPI_MOSI", "SPI_CLK": "SPI_CLK",
+    "SPI_CS": "SPI_CS", "SPI_DC": "SPI_DC",
+    "BACKLIGHT": "BACKLIGHT",
+}
+_BASE.update({"ADC_BUTTON": "adc", "ADC_RANGE": "adc", "ADC_MQ": "adc"})
+
+
+def _lookup(b, idx, inv, np_, raw):
+    kk = _KEYMAP.get(b, b)
     if kk in _UART:
         return Comp("uart", idx, inv, np_, _UART[kk], raw)
     if kk in _ENERGY:
-        return Comp("energy", idx, inv, np_, _ENERGY[kk], raw)
-    return Comp(_BASE.get(kk, "other"), idx, inv, np_, "", raw)
+        c = Comp("energy", idx, inv, np_, _ENERGY[kk], raw)
+        if c.sub == "sel" and inv:
+            c.sub = "sel_inv"
+        return c
+    if kk in _BASE:
+        return Comp(_BASE[kk], idx, inv, np_, "", raw)
+    return None
 
 
-def norm_json(num, pin_enum=PIN_ENUM):
-    """Template/GPIO JSON number -> Comp via PIN_ENUM (or raw '?' if out of range)."""
+def norm_display(name):
+    """Device GPIOs/GPIO display names: 'Relay_i2', 'Switch3', 'BL0937 CF',
+    'LedLink', 'Button_n1', 'DHT22' -> Comp.
+
+    Trailing digits are ambiguous (family name 'DHT22'/'HLWBL CF1' vs
+    instance 'Relay2'), so the longest base is tried first, dropping one
+    digit at a time until a known name matches."""
+    raw = name
+    name = str(name).strip()
+    inv = "_i" in name or name.endswith("i")
+    np_ = "_n" in name
+    m = re.match(r"^(.*?)(\d+)$", name)
+    stem, digits = (m.group(1), m.group(2)) if m else (name, "")
+    for cut in range(len(digits), -1, -1):
+        base = stem + digits[:cut]
+        idx = int(digits[cut:]) if digits[cut:] else 1
+        b = re.sub(r"_[in]+$", "", base).replace(" ", "_").upper()
+        c = _lookup(b, idx, inv, np_, raw)
+        if c:
+            return c
+    return Comp("other", 1, inv, np_, "", raw)
+
+
+def norm_json(num, pin_enum=PIN_ENUM, gpios=None):
+    """Template/GPIO JSON number -> Comp.
+
+    Prefers the device's own GPIOs table (`gpios`: base_num -> display name)
+    since the enum numbering varies between Tasmota builds; falls back to
+    the compile-time PIN_ENUM when no device table is available."""
     if num == 0:
         return Comp("none", raw="None")
     if num == 1:
         return Comp("user", raw="User")
-    base, inst = num // 32, num % 32 + 1
-    if base >= len(pin_enum):
+    base, inst = num - num % 32, num % 32 + 1
+    if gpios is not None:
+        if base in gpios:
+            nm = str(gpios[base])
+            return norm_display(nm + (str(inst) if inst > 1 else ""))
         return Comp("other", inst, raw=f"gpio#{num}")
-    c = norm_name(pin_enum[base])
+    if base // 32 >= len(pin_enum):
+        return Comp("other", inst, raw=f"gpio#{num}")
+    c = norm_name(pin_enum[base // 32])
     c.index = inst
     return c
 
@@ -438,6 +471,7 @@ def generate(info, comps, friendly_names=None):
         rx = u.get("rx", "GPIO3")
         baud = {"tuya": 9600, "cse7766": 4800, "pzem": 9600, "mhz19": 9600,
                 "sds011": 9600, "senseair": 9600, "bl0940": 4800,
+                "bl0939": 4800, "bl0942": 9600,
                 "zigbee": 115200, "ade7953": 4800}.get(famkey, 9600)
         uart_lines += ["uart:", f"  tx_pin: {tx}", f"  rx_pin: {rx}",
                        f"  baud_rate: {baud}", ""]
@@ -497,13 +531,14 @@ def generate(info, comps, friendly_names=None):
     return f"{name}.yaml", "\n".join(y), warns
 
 
-def effective_pins(module_no, template_gpio, gpio_overrides):
+def effective_pins(module_no, template_gpio, gpio_overrides, gpios=None):
     """Merge: cmnd/GPIO user overrides > template GPIO[] > module table.
 
     template_gpio is the 14-entry template array; SLOTS maps each index to
     the real GPIO number. A slot value of 0 means 'None', 1 means 'User'
     (fall back to the module's built-in pin for that GPIO), >1 is an
-    AGPIO-encoded component number.
+    AGPIO-encoded component number, decoded via the device's own GPIOs
+    table when given (`gpios`: base_num -> display name).
     """
     pins = {}
     mod = MODULES.get(module_no or -1, {})
@@ -525,13 +560,13 @@ def effective_pins(module_no, template_gpio, gpio_overrides):
             elif v is None:
                 c = None
             else:
-                c = norm_json(v)
+                c = norm_json(v, gpios=gpios)
         elif isinstance(v, str):        # shouldn't happen for templates
             c = norm_name(v)
         elif v == 0:
             c = Comp("none", raw="None")
         else:
-            c = norm_json(v)
+            c = norm_json(v, gpios=gpios)
         if c is not None:
             pins[g] = c
     # module flag byte -> ADC0

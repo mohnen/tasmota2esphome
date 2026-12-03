@@ -26,6 +26,11 @@ Two methods, run together by default (`--discover http|mqtt|both`):
 
 Results are merged by MAC address.
 
+For every selected device the details (`Module`, `Template`, `GPIOs`,
+`GPIO`) are fetched over HTTP; devices whose web UI is unreachable are
+queried over the MQTT command channel instead (`cmnd/<topic>/<cmd>` →
+`stat/<topic>/RESULT`).
+
 ## What the generated config contains
 
 - `esphome`/`esp8266`/`esp32` block (board guessed from `StatusMEM.FlashSize`
@@ -83,10 +88,11 @@ Results are merged by MAC address.
   comments rather than full protocol emulation.
 - Energy metering chips need calibration values (`hlw8012`, `cse7766`) —
   emitted commented/placeholder where the values can't be derived.
-- Component numbers are decoded with `PIN_ENUM` (ESP8266
-  `UserSelectablePins`, generated from the Tasmota source tree). For
-  ESP32-family devices the numbering differs — those land as TODO
-  comments.
+- Component numbers are decoded using the device's own `GPIOs` table
+  (fetched per device — the numbering varies between Tasmota builds and
+  architectures). `PIN_ENUM` (ESP8266 `UserSelectablePins` from the
+  Tasmota source tree) is only the offline fallback for MQTT replies
+  that lack it.
 
 ## Files
 

@@ -11,9 +11,10 @@ Discovery:
           (and cmnd/sonoffs/Status 0), collect stat/<topic>/STATUS* replies
   both  - default; results merged by MAC
 
-Per selected device the tool fetches Status 0, Module, Template and GPIO
-via the Tasmota HTTP API and writes <out>/<hostname>.yaml plus a
-secrets.yaml stub.
+Per selected device the tool fetches Module, Template, GPIOs and GPIO
+via the Tasmota HTTP API (falling back to cmnd/<topic> over MQTT for
+devices without a reachable web UI) and writes <out>/<hostname>.yaml
+plus a secrets.yaml stub.
 
 Run:  uv run tasmota2esphome.py --list
       uv run tasmota2esphome.py            # discover + pick + generate
@@ -182,8 +183,8 @@ def merge(http_devs, mqtt_devs):
         key = d.get("mac") or d.get("ip") or d.get("topic")
         if key in by:
             old = by[key]
+            d["src"] = (old.get("src") or set()) | (d.get("src") or set())
             old.update({k: v for k, v in d.items() if v})
-            old["src"] = (old.get("src") or set()) | (d.get("src") or set())
         else:
             d.setdefault("src", set())
             by[key] = d
@@ -218,38 +219,131 @@ def pick(devs):
     return sorted(i for i in out if 0 <= i < len(devs))
 
 
-def enrich(d, auth):
-    """Fetch detail commands; add template_name, gpio overrides, module_name."""
+def _gpios_map(resp):
+    """GPIOs command reply -> {base_num: display name}; handles both the
+    {num: name} (http) and {name: num} (mqtt) orientations."""
+    out = {}
+    for v in (resp or {}).values():
+        if not isinstance(v, dict):
+            continue
+        for kk, vv in v.items():
+            if str(kk).isdigit():
+                out[int(kk)] = str(vv)
+            elif isinstance(vv, int):
+                out[vv] = str(kk)
+    return out
+
+
+def _override_map(resp):
+    """cmnd/GPIO reply -> {gpio_pin: Comp} of user-set components; handles
+    both dict orientations."""
+    out = {}
+    for k, v in (resp or {}).items():
+        if not k.startswith("GPIO") or not isinstance(v, dict):
+            continue
+        try:
+            pin = int(k[4:])
+        except ValueError:
+            continue
+        for a, b in v.items():
+            name = b if str(a).isdigit() else a
+            if str(name).lower() != "none":
+                out[pin] = esphome_gen.norm_display(str(name))
+    return out
+
+
+class MqttDetail:
+    """MQTT fallback for devices unreachable via HTTP: publishes
+    cmnd/<topic>/<cmd> and collects stat/<topic>/RESULT replies.
+    Connects lazily on first use."""
+
+    def __init__(self, host, port, user, pw):
+        self.host, self.port, self.user, self.pw = host, port, user, pw
+        self.cli = None
+        self.q = queue.Queue()
+
+    def _ensure(self):
+        if self.cli is not None:
+            return
+        import paho.mqtt.client as mqtt
+        cli = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
+        if self.user:
+            cli.username_pw_set(self.user, self.pw or "")
+        cli.on_connect = (lambda c, u, f, rc, props=None:
+                          c.subscribe("stat/+/RESULT"))
+        cli.on_message = lambda c, u, m: self.q.put((m.topic, m.payload))
+        cli.connect(self.host, self.port)
+        cli.loop_start()
+        self.cli = cli
+
+    def fetch(self, topic, cmds, wait=2.5):
+        self._ensure()
+        while not self.q.empty():
+            self.q.get()
+        for c in cmds:
+            self.cli.publish(f"cmnd/{topic}/{c}", "")
+        got, end = [], time.time() + wait
+        while time.time() < end:
+            try:
+                t, p = self.q.get(timeout=max(0.05, end - time.time()))
+            except queue.Empty:
+                break
+            parts = t.split("/")
+            if len(parts) == 3 and parts[0] == "stat" \
+                    and parts[1].lower() == topic.lower():
+                try:
+                    got.append(json.loads(p))
+                except Exception:
+                    pass
+        return got
+
+    def close(self):
+        if self.cli:
+            self.cli.loop_stop()
+            self.cli.disconnect()
+            self.cli = None
+
+
+def enrich(d, auth, mq=None):
+    """Fetch Module/Template/GPIOs/GPIO details over HTTP, falling back to
+    the MQTT command channel when the device has no reachable web UI.
+    Adds module_name, template/template_name, gpios, gpio_overrides."""
+    resp = {}
     ip = d.get("ip")
-    if not ip:
-        return
-    try:
-        m = tasmota_cmd(ip, "Module", auth)
-        val = m.get("Module", {})
-        if isinstance(val, dict):
-            num, d["module_name"] = next(iter(val.items()))
-            d["module"] = int(num)
-        else:
-            d["module_name"] = str(val)
-    except Exception:
-        pass
-    try:
-        t = tasmota_cmd(ip, "Template", auth)
-        d["template"] = t
-        d["template_name"] = t.get("NAME")
-    except Exception:
-        d["template"] = None
-    try:
-        g = tasmota_cmd(ip, "GPIO", auth)
-        ov = {}
-        for k, v in g.items():
-            pin = int(k.replace("GPIO", ""))
-            for _num, name in v.items():
-                if str(name).lower() != "none":
-                    ov[pin] = esphome_gen.norm_display(str(name))
-        d["gpio_overrides"] = ov
-    except Exception:
-        d["gpio_overrides"] = {}
+    if ip:
+        for key, cmd in (("Module", "Module"), ("Template", "Template"),
+                         ("GPIOs", "GPIOs 1"), ("GPIO", "GPIO")):
+            try:
+                resp[key] = tasmota_cmd(ip, cmd, auth)
+            except Exception:
+                resp[key] = {}
+    if mq and not resp.get("Template") and d.get("topic"):
+        merged = {}
+        for r in mq.fetch(d["topic"],
+                          ("Module", "Template", "GPIOs 1", "GPIO")):
+            for k in r:
+                if k == "Module":
+                    merged["Module"] = r
+                elif k == "NAME":
+                    merged["Template"] = r
+                elif k.startswith("GPIOs"):
+                    merged.setdefault("GPIOs", {}).update(r)
+                elif k.startswith("GPIO"):
+                    merged.setdefault("GPIO", {}).update(r)
+        resp.update({k: v for k, v in merged.items() if not resp.get(k)})
+
+    val = (resp.get("Module") or {}).get("Module", {})
+    if isinstance(val, dict) and val:
+        num, d["module_name"] = next(iter(val.items()))
+        d["module"] = int(num)
+    elif val:
+        d["module_name"] = str(val)
+
+    t = resp.get("Template") or {}
+    d["template"] = t or None
+    d["template_name"] = t.get("NAME")
+    d["gpios"] = _gpios_map(resp.get("GPIOs")) or None
+    d["gpio_overrides"] = _override_map(resp.get("GPIO"))
 
 
 def write_secrets(outdir, ssid):
@@ -317,28 +411,34 @@ def main():
     outdir = Path(args.out)
     outdir.mkdir(parents=True, exist_ok=True)
 
-    ssid = None
-    for i in sel:
-        d = devs[i]
-        label = d.get("hostname") or d.get("topic") or d.get("ip")
-        print(f"\n[{i}] {label} ...", flush=True)
-        enrich(d, args.tasmota_auth)
-        pins = esphome_gen.effective_pins(
-            d.get("module"),
-            (d.get("template") or {}).get("GPIO"),
-            d.get("gpio_overrides") or {})
-        d["module_name"] = d.get("module_name") or (
-            esphome_gen.MODULES.get(d["module"], {}).get("name")
-            if d.get("module") else None)
-        if d.get("ssid"):
-            ssid = ssid or d["ssid"]
-        fn, text, warns = esphome_gen.generate(d, pins, d.get("friendly") or [])
-        path = outdir / fn
-        path.write_text(text, encoding="utf8")
-        used = len(pins)
-        print(f"    {used} pins mapped -> {path}")
-        for w in warns:
-            print(f"    warning: {w}")
+    mq = MqttDetail(host, port, args.mqtt_user, args.mqtt_pass)
+    try:
+        ssid = None
+        for i in sel:
+            d = devs[i]
+            label = d.get("hostname") or d.get("topic") or d.get("ip")
+            print(f"\n[{i}] {label} ...", flush=True)
+            enrich(d, args.tasmota_auth, mq)
+            pins = esphome_gen.effective_pins(
+                d.get("module"),
+                (d.get("template") or {}).get("GPIO"),
+                d.get("gpio_overrides") or {},
+                d.get("gpios"))
+            d["module_name"] = d.get("module_name") or (
+                esphome_gen.MODULES.get(d["module"], {}).get("name")
+                if d.get("module") else None)
+            if d.get("ssid"):
+                ssid = ssid or d["ssid"]
+            fn, text, warns = esphome_gen.generate(
+                d, pins, d.get("friendly") or [])
+            path = outdir / fn
+            path.write_text(text, encoding="utf8")
+            used = len(pins)
+            print(f"    {used} pins mapped -> {path}")
+            for w in warns:
+                print(f"    warning: {w}")
+    finally:
+        mq.close()
 
     sp = write_secrets(outdir, ssid or "mohnen.net")
     if sp:
