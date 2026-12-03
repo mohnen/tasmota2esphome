@@ -289,14 +289,17 @@ def generate(info, comps, friendly_names=None):
     hdr.append("#   flash ESPHome onto this device via Tasmota OTA (minimal build)")
     hdr.append("#   or serial - it will not run until flashed.")
 
-    y = ["\n".join(hdr), "", "esphome:", f"  name: {name}",
-         f"  friendly_name: \"{fname}\"", "",
+    y = ["\n".join(hdr), "",
+         "substitutions:", f"  device_name: {name}",
+         f"  device_name_friendly: \"{fname}\"", "",
+         "esphome:", "  name: ${device_name}",
+         "  friendly_name: ${device_name_friendly}", "",
          *board, "",
          "logger:", "", "api:", "  # encryption:", "  #   key: !secret api_key",
          "", "ota:", "  - platform: esphome", "",
          "wifi:", "  ssid: !secret wifi_ssid",
          "  password: !secret wifi_password",
-         "  ap:", f"    ssid: \"{name} fallback\"",
+         "  ap:", "    ssid: \"${device_name} fallback\"",
          "", "# captive_portal:", "# web_server:", "#   port: 80", ""]
 
     switches, binsens, sensors, lights, outputs = [], [], [], [], []
