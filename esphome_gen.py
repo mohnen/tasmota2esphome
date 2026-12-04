@@ -356,7 +356,8 @@ def generate(info, comps, friendly_names=None, api_key=None):
             lights.append(
                 "  - platform: binary\n"
                 f"    name: \"{ent_name}\"\n"
-                f"    output: {oid}")
+                f"    output: {oid}\n"
+                "    disabled_by_default: true")
         elif fam == "pwm":
             plat = "ledc" if is32 else "esp8266_pwm"
             if c.inv:
