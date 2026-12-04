@@ -111,3 +111,5 @@ queried over the MQTT command channel instead (`cmnd/<topic>/<cmd>` →
 | `tasmota_modules.py`  | generated: Tasmota module pin tables + PIN_ENUM       |
 | `gen_modules.py`      | regenerates `tasmota_modules.py` from the Tasmota headers (`_tasmota_template*.h`) |
 | `test_fixtures.py`    | offline test replaying captured device data           |
+
+Made with support of devin.ai
