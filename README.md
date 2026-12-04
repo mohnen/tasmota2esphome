@@ -43,9 +43,10 @@ queried over the MQTT command channel instead (`cmnd/<topic>/<cmd>` →
   `ota` (esphome platform + `encryption:`), `wifi` (`!secret`
   placeholders, `min_auth_mode: WPA2`, `ap:` fallback), `captive_portal`,
   commented `web_server`.
-- **Only the GPIOs actually in use** — taken from the device's `Template`
-  (or its built-in module pin table when no custom template is set), plus
-  any `GPIO`-command overrides:
+- **Only the GPIOs actually in use** — mirroring what Tasmota runs:
+  `Module 0` → the device's custom template; `Module > 0` → the built-in
+  module's pin table (the stored template is then inactive), plus any
+  `GPIO`-command overrides:
 
   | Tasmota                     | ESPHome                                   |
   |-----------------------------|-------------------------------------------|

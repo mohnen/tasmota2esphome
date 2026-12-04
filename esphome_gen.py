@@ -542,48 +542,40 @@ def generate(info, comps, friendly_names=None, api_key=None):
 
 
 def effective_pins(module_no, template_gpio, gpio_overrides, gpios=None):
-    """Merge: cmnd/GPIO user overrides > template GPIO[] > module table.
+    """The pin config Tasmota actually runs, mirroring ModuleGpios():
 
-    template_gpio is the 14-entry template array; SLOTS maps each index to
-    the real GPIO number. A slot value of 0 means 'None', 1 means 'User'
-    (fall back to the module's built-in pin for that GPIO), >1 is an
-    AGPIO-encoded component number, decoded via the device's own GPIOs
-    table when given (`gpios`: base_num -> display name).
+    - module > 0: the built-in module table only. The stored template is
+      leftover data and is NOT applied (Tasmota only uses it for module 0).
+    - module == 0: the stored template GPIO[] array. Slot value 0 = None,
+      1 = User/unassigned, >1 = an AGPIO-encoded component (decoded via
+      the device's own GPIOs table when given, else PIN_ENUM).
+    - cmnd/GPIO user overrides win in both cases.
     """
     pins = {}
-    mod = MODULES.get(module_no or -1, {})
-    mod_gpio = mod.get("gpio", {})
 
-    tmpl = {}
-    if template_gpio:
-        for i, v in enumerate(template_gpio):
-            g = SLOTS[i] if i < len(SLOTS) else i
-            tmpl[g] = v
-
-    # per-GPIO effective value: template slot if set (0..>1), else module pin
-    for g in set(mod_gpio) | set(tmpl):
-        v = tmpl.get(g, 1)  # absent template -> 'User' -> module default
-        if v == 1 or (v == 0 and g in mod_gpio and g not in tmpl):
-            v = mod_gpio.get(g)
-            if isinstance(v, str):
-                c = norm_name(v)
-            elif v is None:
-                c = None
-            else:
-                c = norm_json(v, gpios=gpios)
-        elif isinstance(v, str):        # shouldn't happen for templates
-            c = norm_name(v)
-        elif v == 0:
-            c = Comp("none", raw="None")
-        else:
-            c = norm_json(v, gpios=gpios)
-        if c is not None:
+    def add(g, c):
+        if c is not None and c.family not in ("none", "user"):
             pins[g] = c
-    # module flag byte -> ADC0
-    if mod.get("adc0") and -1 not in pins:
-        pins[-1] = norm_name(mod["adc0"])
+
+    if module_no:
+        mod = MODULES.get(module_no, {})
+        for g, v in mod.get("gpio", {}).items():
+            if isinstance(v, str):
+                add(g, norm_name(v))
+            else:
+                add(g, norm_json(v, gpios=gpios))
+        if mod.get("adc0"):             # flag byte -> ADC0
+            add(-1, norm_name(mod["adc0"]))
+    elif template_gpio:
+        for i, v in enumerate(template_gpio):
+            if v <= 1:                  # 0 = None, 1 = User (unassigned)
+                continue
+            g = SLOTS[i] if i < len(SLOTS) else i
+            if isinstance(v, str):
+                add(g, norm_name(v))
+            else:
+                add(g, norm_json(v, gpios=gpios))
+
     for g, c in gpio_overrides.items():
-        if c.family not in ("none", "user"):
-            pins[g] = c                  # cmnd/GPIO user assignment wins
-    return {g: c for g, c in pins.items()
-            if c.family not in ("none", "user")}
+        add(g, c)
+    return pins
