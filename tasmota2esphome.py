@@ -271,7 +271,7 @@ class MqttDetail:
         if self.user:
             cli.username_pw_set(self.user, self.pw or "")
         cli.on_connect = (lambda c, u, f, rc, props=None:
-                          c.subscribe("stat/+/RESULT"))
+                          c.subscribe("stat/#"))
         cli.on_message = lambda c, u, m: self.q.put((m.topic, m.payload))
         cli.connect(self.host, self.port)
         cli.loop_start()
@@ -314,7 +314,11 @@ def enrich(d, auth, mq=None):
     if ip:
         for key, cmd in (("Module", "Module"), ("Template", "Template"),
                          ("GPIOs", "GPIOs 1"), ("GPIO", "GPIO"),
-                         ("PulseTime", "PulseTime")):
+                         ("PulseTime", "PulseTime"), ("Status0", "Status 0"),
+                         ("SetOption114", "SetOption114"),
+                         ("SetOption73", "SetOption73"),
+                         ("Rule1", "Rule1"), ("Rule2", "Rule2"),
+                         ("Rule3", "Rule3")):
             try:
                 resp[key] = tasmota_cmd(ip, cmd, auth)
             except Exception:
@@ -322,7 +326,9 @@ def enrich(d, auth, mq=None):
     if mq and not resp.get("Template") and d.get("topic"):
         merged = {}
         for r in mq.fetch(d["topic"], ("Module", "Template", "GPIOs 1",
-                                       "GPIO", "PulseTime")):
+                                       "GPIO", "PulseTime", "Status 0",
+                                       "SetOption114", "SetOption73",
+                                       "Rule1", "Rule2", "Rule3")):
             for k in r:
                 if k == "Module":
                     merged["Module"] = r
@@ -334,6 +340,11 @@ def enrich(d, auth, mq=None):
                     merged.setdefault("GPIOs", {}).update(r)
                 elif k.startswith("GPIO"):
                     merged.setdefault("GPIO", {}).update(r)
+                elif k.startswith("Status"):
+                    merged.setdefault("Status0", {}).update(r)
+                elif k in ("SetOption114", "SetOption73",
+                           "Rule1", "Rule2", "Rule3"):
+                    merged[k] = r
         resp.update({k: v for k, v in merged.items() if not resp.get(k)})
 
     val = (resp.get("Module") or {}).get("Module", {})
@@ -350,6 +361,23 @@ def enrich(d, auth, mq=None):
     d["gpio_overrides"] = _override_map(resp.get("GPIO"))
     d["pulsetime"] = ((resp.get("PulseTime") or {})
                       .get("PulseTime", {}).get("Set", []))
+
+    st0 = resp.get("Status0") or {}
+    st = st0.get("Status", {})
+    d["switchmode"] = st.get("SwitchMode") or []
+    d["poweronstate"] = st.get("PowerOnState")
+    d["teleperiod"] = st0.get("StatusLOG", {}).get("TelePeriod")
+
+    def _on(key):
+        v = (resp.get(key) or {}).get(key)
+        return v in (1, "1", "ON", True)
+    d["so114"], d["so73"] = _on("SetOption114"), _on("SetOption73")
+
+    d["rules"] = [
+        {"name": rn, "state": rr.get("State"), "text": rr.get("Rules")}
+        for rn in ("Rule1", "Rule2", "Rule3")
+        for rr in [(resp.get(rn) or {}).get(rn, {})]
+        if isinstance(rr, dict) and (rr.get("Rules") or "").strip()]
 
 
 def write_secrets(outdir, ssid):

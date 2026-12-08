@@ -36,6 +36,15 @@ FIXTURES = [
                      "GPIO": [1] * 14, "FLAG": 0, "BASE": 18},
         "friendly": ["Mülltonnen", "Schuppen"],
         "gpio_overrides": {9: g.norm_display("Switch3")},
+        # detached input + enabled (dead) rules as found on the real device
+        "switchmode": [0, 0, 15] + [0] * 5,
+        "so114": True,
+        "rules": [
+            {"name": "Rule1", "state": "ON",
+             "text": "on Switch1#state do Power1 %value% endon"},
+            {"name": "Rule2", "state": "ON",
+             "text": "on Switch2#state do Power2 %value% endon"},
+        ],
     },
     # 192.168.178.99 trockner - module 0 (custom SHP5 template, CSE7766
     # energy metering over UART) - exercises the device GPIOs decode table
@@ -55,6 +64,29 @@ FIXTURES = [
                   256: "Relay_i", 320: "Led_i", 5728: "Option A",
                   3072: "CSE7766 Tx", 3104: "CSE7766 Rx"},
         "friendly": ["Trocker-Main", "Relay 2"],
+        "teleperiod": 30,
+    },
+    # 192.168.178.85 wohnzimmer - module 0 Milfra TB41 wall dimmer:
+    # mains relay + relay2 + PWM dimmer + 2 pushbutton wall inputs
+    {
+        "hostname": "wohnzimmer", "ip": "192.168.178.85",
+        "mac": "A4:CF:12:00:00:01", "version": "13.2.0(tasmota)",
+        "hardware": "ESP8285", "module": 0,
+        "module_name": "Milfra TB41", "ssid": "mohnen.net",
+        "topic": "wohnzimmer", "device_name": "Wohnzimmer",
+        "flash_kb": 1024, "template_name": "TB41",
+        "template": {"NAME": "TB41", "GPIO": [0] * 14,
+                     "FLAG": 0, "BASE": 18},
+        "gpio_overrides": {
+            0: g.norm_display("LedLink_i"), 3: g.norm_display("Relay_i2"),
+            4: g.norm_display("HLWBL CF"), 5: g.norm_display("HLWBL CF1"),
+            12: g.norm_display("HLWBL SEL"), 13: g.norm_display("Switch2"),
+            14: g.norm_display("PWM1"), 15: g.norm_display("Relay_i1"),
+            16: g.norm_display("Switch1"),
+        },
+        "friendly": ["Wohnzimmer Links", "Wohnzimmer Rechts"],
+        "switchmode": [3, 3] + [0] * 26,
+        "teleperiod": 10,
     },
     # 192.168.178.88 roterstern - module 18 Generic
     {

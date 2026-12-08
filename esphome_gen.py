@@ -271,6 +271,15 @@ def generate(info, comps, friendly_names=None, api_key=None):
     import secrets
     friendly_names = friendly_names or []
     pts = info.get("pulsetime") or []
+    smm = info.get("switchmode") or []
+    so114 = bool(info.get("so114"))      # switches detached from relays
+    so73 = bool(info.get("so73"))        # buttons detached from relays
+    ui = (f"{info['teleperiod']}s" if info.get("teleperiod") else "60s")
+    restore = {0: "ALWAYS_OFF", 1: "ALWAYS_ON",
+               2: "RESTORE_INVERTED_DEFAULT_ON",
+               3: "RESTORE_DEFAULT_ON",
+               4: "ALWAYS_ON"}.get(info.get("poweronstate"),
+                                  "RESTORE_DEFAULT_ON")
     api_key = api_key or base64.b64encode(secrets.token_bytes(32)).decode()
     name = slug(info.get("hostname") or info.get("topic") or info.get("device_name", "device"))
     fname = (info.get("device_name") or friendly_names[0] if friendly_names
@@ -319,6 +328,48 @@ def generate(info, comps, friendly_names=None, api_key=None):
     onewire = []
     dht_model = {"dht11": "DHT11", "dht22": "AM2302", "si7021": "SI7021"}
 
+    # Tasmota couples input channel i to POWER channel i (unless detached
+    # by SetOption73/114 or SwitchMode 15/16). Rebuild that coupling as
+    # ESPHome automations: button/switch i toggles light_i (PWM dimmer,
+    # which itself drives relay_i below) or relay_i.
+    relay_idx = {c.index for c in comps.values() if c.family == "relay"}
+    pwm_idx = {c.index for c in comps.values() if c.family == "pwm"}
+
+    def _coupling(fam, idx):
+        """-> (automation_lines, note) for a button/switch input."""
+        if fam == "switch":
+            mode = smm[idx - 1] if idx - 1 < len(smm) else 0
+            detached, so = so114, "114"
+        else:
+            mode, detached, so = 0, so73, "73"
+        if detached:
+            return None, (f"{fam} {idx} detached (SetOption{so}) - "
+                          f"reports state only, no local coupling")
+        if mode in (15, 16):
+            return None, (f"SwitchMode{idx}={mode} (PUSH_IGNORE) - "
+                          f"reports state only")
+        if idx in pwm_idx:
+            act, tgt = "light", f"light_{idx}"
+        elif idx in relay_idx:
+            act, tgt = "switch", f"relay_{idx}"
+        else:
+            return None, None
+        if mode == 0:
+            trig = "on_state" if fam == "switch" else "on_press"
+            return [(trig, f"{act}.toggle: {tgt}")], None
+        if mode in (1, 2):
+            on_a, off_a = ("turn_on", "turn_off") if mode == 1 \
+                else ("turn_off", "turn_on")
+            return [("on_press", f"{act}.{on_a}: {tgt}"),
+                    ("on_release", f"{act}.{off_a}: {tgt}")], None
+        if mode in (13, 14):
+            return [("on_press" if mode == 13 else "on_release",
+                     f"{act}.turn_on: {tgt}")], None
+        # 3-12: pushbutton/hold/multi-click variants -> press toggles
+        return [("on_press", f"{act}.toggle: {tgt}")], \
+            (f"SwitchMode{idx}={mode} approximated as press-toggle "
+             f"(hold-to-dim / multi-click not replicated)")
+
     for pin in sorted(comps):
         c = comps[pin]
         p = _pin(pin)
@@ -343,14 +394,20 @@ def generate(info, comps, friendly_names=None, api_key=None):
                 f"    name: \"{ent_name}\"\n"
                 f"{_indent(_pin_yaml(pin, inv=c.inv), 4)}\n"
                 f"    id: relay_{i}\n"
-                "    restore_mode: RESTORE_DEFAULT_ON" + extra)
+                f"    restore_mode: {restore}" + extra)
         elif fam in ("button", "switch"):
             pullup = not c.np
             inv = not c.inv  # buttons/switches are active-low unless _i
+            lines, note = _coupling(fam, i)
+            auto = "".join(f"\n    {trig}:\n      - {act}"
+                           for trig, act in (lines or []))
+            if note:
+                comments.append(f"# GPIO{pin}: {note}")
             binsens.append(
                 "  - platform: gpio\n"
                 f"    name: \"{ent_name}\"\n"
-                f"{_indent(_pin_yaml(pin, inv=inv, pullup=pullup), 4)}")
+                f"{_indent(_pin_yaml(pin, inv=inv, pullup=pullup), 4)}"
+                + auto)
         elif fam == "ledlink":
             extra_top.append(
                 "status_led:\n"
@@ -371,16 +428,23 @@ def generate(info, comps, friendly_names=None, api_key=None):
             if c.inv:
                 comments.append(f"# GPIO{pin}: PWM_i{i} - inverted PWM; use "
                                 f"output.inverted or a transistor stage")
+            # Tasmota couples the PWM dim channel with the same-index mains
+            # relay (e.g. Milfra TB41) - the light toggles the relay too
+            extra = ""
+            if i in relay_idx:
+                extra = (f"\n    on_turn_on:\n      - switch.turn_on: relay_{i}"
+                         f"\n    on_turn_off:\n      - switch.turn_off: relay_{i}")
             lights.append(
                 f"  - platform: {plat}\n"
                 f"    name: \"{ent_name}\"\n"
-                f"    pin: {p}")
+                f"    id: light_{i}\n"
+                f"    pin: {p}" + extra)
         elif fam == "counter":
             sensors.append(
                 "  - platform: pulse_counter\n"
                 f"    name: \"{ent_name}\"\n"
                 f"{_indent(_pin_yaml(pin, pullup=not c.np), 4)}\n"
-                "    update_interval: 60s\n"
+                f"    update_interval: {ui}\n"
                 "    count_mode:\n"
                 "      rising_edge: DISABLE\n"
                 "      falling_edge: INCREMENT")
@@ -403,7 +467,7 @@ def generate(info, comps, friendly_names=None, api_key=None):
                 f"      name: \"{ent_name} Temperature\"\n"
                 "    humidity:\n"
                 f"      name: \"{ent_name} Humidity\"\n"
-                "    update_interval: 60s")
+                f"    update_interval: {ui}")
         elif fam == "dsb":
             onewire.append(pin)
             sensors.append(
@@ -417,7 +481,7 @@ def generate(info, comps, friendly_names=None, api_key=None):
                 "  - platform: adc\n"
                 f"    name: \"{ent_name}\"\n"
                 "    pin: A0\n"
-                "    update_interval: 60s")
+                f"    update_interval: {ui}")
         elif fam == "irsend":
             extra_top.append(
                 "remote_transmitter:\n"
@@ -481,6 +545,13 @@ def generate(info, comps, friendly_names=None, api_key=None):
         else:
             comments.append(f"# GPIO{pin}: {c.raw} - not mapped, add manually")
 
+    for r in info.get("rules") or []:
+        if r.get("state") in (1, "1", "ON", True):
+            comments.append(
+                f"# enabled Tasmota rule {r['name']} not converted:")
+            for ln in (r.get("text") or "").splitlines():
+                comments.append(f"#   {ln}")
+
     # ---- uart / energy blocks
     uart_lines = []
     for famkey, u in uarts.items():
@@ -522,7 +593,7 @@ def generate(info, comps, friendly_names=None, api_key=None):
                 "    current:", "      name: Current",
                 "    voltage:", "      name: Voltage",
                 "    power:", "      name: Power",
-                "    update_interval: 60s",
+                f"    update_interval: {ui}",
                 "    # model: BL0937  # uncomment for BL0937 chips"] + sensors
         else:
             comments.append("# energy pins present but no CF pin found")

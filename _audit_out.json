@@ -1,0 +1,10924 @@
+{
+ "Dose4": {
+  "Status 0": {
+   "Status": {
+    "Module": 8,
+    "DeviceName": "Dose4",
+    "FriendlyName": [
+     "Stern links"
+    ],
+    "Topic": "Dose4",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 0,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 1,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "sonoffs",
+    "OtaUrl": "http://thehackbox.org/tasmota/release/sonoff.bin",
+    "RestartReason": "Software/System restart",
+    "Uptime": "7T13:40:07",
+    "StartupUTC": "2026-11-30T17:10:38",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 148,
+    "BCResetTime": "2021-11-22T16:38:09",
+    "SaveCount": 4578,
+    "SaveAddress": "F7000"
+   },
+   "StatusFWR": {
+    "Version": "10.0.0(tasmota)",
+    "BuildDateTime": "2021-10-19T08:23:49",
+    "Boot": 6,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8266EX",
+    "CR": "346/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     ""
+    ],
+    "TelePeriod": 300,
+    "Resolution": "55A180C0",
+    "SetOption": [
+     "00008029",
+     "2805C8000100060000005AFF000000000000",
+     "00000088",
+     "00006000",
+     "00004000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 612,
+    "Free": 388,
+    "Heap": 22,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "14405E",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8FDAC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "00000020"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "Dose4",
+    "IPAddress": "192.168.178.135",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "BC:DD:C2:80:2E:AD",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 5,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_802EAD",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 4,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:45",
+    "Local": "2026-12-08T07:50:45",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:45"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:45",
+    "Uptime": "7T13:40:07",
+    "UptimeSec": 654007,
+    "Heap": 20,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 4,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "74:42:7F:B6:FA:0D",
+     "Channel": 11,
+     "Mode": "11n",
+     "RSSI": 54,
+     "Signal": -73,
+     "LinkCount": 4,
+     "Downtime": "0T00:17:28"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime1": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime2": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime3": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime4": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime5": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime6": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime7": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime8": {
+    "Set": 0,
+    "Remaining": 0
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 1
+  },
+  "LedState": {
+   "LedState": 0
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "ON"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Generic",
+   "GPIO": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4704
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "8": "Sonoff S2X"
+   }
+  }
+ },
+ "Fensterbank": {
+  "Status 0": {
+   "Status": {
+    "Module": 1,
+    "DeviceName": "Fensterbank",
+    "FriendlyName": [
+     "Fensterbank"
+    ],
+    "Topic": "Fensterbank",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 1,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 1,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/",
+    "RestartReason": "Software/System restart",
+    "Uptime": "434T19:15:52",
+    "StartupUTC": "2025-09-29T11:34:53",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 97,
+    "BCResetTime": "2021-09-28T17:24:18",
+    "SaveCount": 14782,
+    "SaveAddress": "F7000"
+   },
+   "StatusFWR": {
+    "Version": "9.5.0(tasmota)",
+    "BuildDateTime": "2021-06-17T08:26:35",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8266EX",
+    "CR": "387/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "40008069",
+     "2805C8000100060000005AFF000000000000",
+     "00000088",
+     "00006000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 607,
+    "Free": 396,
+    "Heap": 21,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "14405E",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8FDAC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "00000020"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "Fensterbank",
+    "IPAddress": "192.168.178.86",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer": "192.168.178.5",
+    "Mac": "5C:CF:7F:7A:51:CE",
+    "Webserver": 2,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_7A51CE",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 480,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:45",
+    "Local": "2026-12-08T07:50:45",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:45"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:45",
+    "Uptime": "434T19:15:52",
+    "UptimeSec": 37566952,
+    "Heap": 19,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 480,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "74:42:7F:B6:FA:0D",
+     "Channel": 11,
+     "Mode": "11n",
+     "RSSI": 52,
+     "Signal": -74,
+     "LinkCount": 284,
+     "Downtime": "0T13:01:42"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime1": {
+    "Set": 0,
+    "Remaining": 1088022
+   },
+   "PulseTime2": {
+    "Set": 0,
+    "Remaining": 1088022
+   },
+   "PulseTime3": {
+    "Set": 0,
+    "Remaining": 1088022
+   },
+   "PulseTime4": {
+    "Set": 0,
+    "Remaining": 1088022
+   },
+   "PulseTime5": {
+    "Set": 0,
+    "Remaining": 1088022
+   },
+   "PulseTime6": {
+    "Set": 0,
+    "Remaining": 1088022
+   },
+   "PulseTime7": {
+    "Set": 0,
+    "Remaining": 1088022
+   },
+   "PulseTime8": {
+    "Set": 0,
+    "Remaining": 1088022
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "ON"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Generic",
+   "GPIO": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4704
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "1": "Sonoff Basic"
+   }
+  }
+ },
+ "Ventilator": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "Ventilator",
+    "FriendlyName": [
+     "Ventilator"
+    ],
+    "Topic": "Ventilator",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 1,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 1,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://thehackbox.org/tasmota/release/sonoff.bin",
+    "RestartReason": "Power On",
+    "Uptime": "87T10:10:02",
+    "StartupUTC": "2026-09-11T20:40:43",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 65,
+    "BCResetTime": "2021-09-26T10:44:59",
+    "SaveCount": 8067,
+    "SaveAddress": "F6000"
+   },
+   "StatusFWR": {
+    "Version": "9.5.0(tasmota)",
+    "BuildDateTime": "2021-06-17T08:26:35",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285",
+    "CR": "381/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "00028069",
+     "2805C8000100060000005A0A000000000000",
+     "00000288",
+     "00006000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 607,
+    "Free": 396,
+    "Heap": 23,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8FDAC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "00000020"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "Ventilator",
+    "IPAddress": "192.168.178.111",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer": "192.168.178.5",
+    "Mac": "D8:F1:5B:82:8B:18",
+    "Webserver": 2,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_828B18",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 9,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:45",
+    "Local": "2026-12-08T07:50:45",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:45",
+    "Switch1": "ON"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:45",
+    "Uptime": "87T10:10:02",
+    "UptimeSec": 7553402,
+    "Heap": 23,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 9,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "2C:91:AB:02:90:0D",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 92,
+     "Signal": -54,
+     "LinkCount": 6,
+     "Downtime": "0T00:01:02"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime1": {
+    "Set": 0,
+    "Remaining": 1036643
+   },
+   "PulseTime2": {
+    "Set": 0,
+    "Remaining": 1036643
+   },
+   "PulseTime3": {
+    "Set": 0,
+    "Remaining": 1036643
+   },
+   "PulseTime4": {
+    "Set": 0,
+    "Remaining": 1036643
+   },
+   "PulseTime5": {
+    "Set": 0,
+    "Remaining": 1036643
+   },
+   "PulseTime6": {
+    "Set": 0,
+    "Remaining": 1036643
+   },
+   "PulseTime7": {
+    "Set": 0,
+    "Remaining": 1036643
+   },
+   "PulseTime8": {
+    "Set": 0,
+    "Remaining": 1036643
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "ON"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Sonoff Mini",
+   "GPIO": [
+    32,
+    0,
+    0,
+    0,
+    160,
+    0,
+    0,
+    0,
+    224,
+    320,
+    0,
+    0,
+    1,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 1
+  },
+  "Module": {
+   "Module": {
+    "0": "Sonoff Mini"
+   }
+  }
+ },
+ "bad2og": {
+  "Status 0": {
+   "Status": {
+    "Module": 10,
+    "DeviceName": "Bad 2.OG",
+    "FriendlyName": [
+     "Bad 2.OG"
+    ],
+    "Topic": "bad2og",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Power On",
+    "Uptime": "335T15:29:03",
+    "StartupUTC": "2026-01-06T15:21:42",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 42,
+    "BCResetTime": "2021-09-28T21:24:46",
+    "SaveCount": 8393,
+    "SaveAddress": "F5000"
+   },
+   "StatusFWR": {
+    "Version": "11.1.0(tasmota)",
+    "BuildDateTime": "2022-04-13T06:40:42",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285",
+    "CR": "367/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "40008009",
+     "2805C80001000600003C5A0A000000000000",
+     "00000088",
+     "00006000",
+     "00004000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 626,
+    "Free": 376,
+    "Heap": 20,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8FDAC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "04000020"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45,56,62",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "bad2og",
+    "IPAddress": "192.168.178.105",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "60:01:94:8E:03:86",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_8E0386",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 37,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:45",
+    "Local": "2026-12-08T07:50:45",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:45"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:45",
+    "Uptime": "335T15:29:03",
+    "UptimeSec": 28999743,
+    "Heap": 23,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 37,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "2C:91:AB:02:90:0D",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 100,
+     "Signal": -32,
+     "LinkCount": 20,
+     "Downtime": "0T00:04:42"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296,
+     1065296
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Generic",
+   "GPIO": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "10": "Sonoff Touch"
+   }
+  }
+ },
+ "Bunter-Stern": {
+  "Status 0": {
+   "Status": {
+    "Module": 1,
+    "DeviceName": "Bunter_Stern",
+    "FriendlyName": [
+     "Bunter_Stern"
+    ],
+    "Topic": "bunter_stern",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 1,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0,
+    "StatusRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "sonoffs",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Power On",
+    "Uptime": "15T18:22:02",
+    "StartupUTC": "2026-11-22T12:28:43",
+    "Sleep": 200,
+    "CfgHolder": 4617,
+    "BootCount": 136,
+    "BCResetTime": "2022-06-17T18:26:17",
+    "SaveCount": 4992,
+    "SaveAddress": "F5000"
+   },
+   "StatusFWR": {
+    "Version": "12.2.0(tasmota)",
+    "BuildDateTime": "2022-10-17T08:39:23",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8266EX",
+    "CR": "374/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     ""
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "0000A849",
+     "2805C80001000600003C5AFF002800000000",
+     "00000088",
+     "00006000",
+     "00004000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 626,
+    "Free": 376,
+    "Heap": 20,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "14405E",
+    "FlashFrequency": 40,
+    "FlashMode": "DOUT",
+    "Features": [
+     "00000809",
+     "8F9AC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "54000020",
+     "00000000"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45,62",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "Bunter-Stern",
+    "IPAddress": "192.168.178.79",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "68:C6:3A:A1:DA:07",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_A1DA07",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 9,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:45",
+    "Local": "2026-12-08T07:50:45",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:45"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:45",
+    "Uptime": "15T18:22:02",
+    "UptimeSec": 1362122,
+    "Heap": 18,
+    "SleepMode": "Dynamic",
+    "Sleep": 200,
+    "LoadAvg": 4,
+    "MqttCount": 9,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "74:42:7F:B6:FA:0D",
+     "Channel": 11,
+     "Mode": "11n",
+     "RSSI": 76,
+     "Signal": -62,
+     "LinkCount": 6,
+     "Downtime": "0T05:36:31"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "ON"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Generic",
+   "GPIO": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4704
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "1": "Sonoff Basic"
+   }
+  }
+ },
+ "Esszimmer": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "Esszimmer",
+    "FriendlyName": [
+     "Deckenleuchte",
+     "unused",
+     "Summer"
+    ],
+    "Topic": "esszimmer",
+    "ButtonTopic": "0",
+    "Power": "001",
+    "PowerLock": "000",
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0,
+    "StatusRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Software/System restart",
+    "Uptime": "434T19:15:50",
+    "StartupUTC": "2025-09-29T11:34:54",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 53,
+    "BCResetTime": "2022-02-09T15:22:24",
+    "SaveCount": 19482,
+    "SaveAddress": "F8000"
+   },
+   "StatusFWR": {
+    "Version": "14.2.0(release-tasmota)",
+    "BuildDateTime": "2024-08-14T12:36:35",
+    "Boot": 31,
+    "Core": "2_7_7",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8266EX",
+    "CR": "394/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     ""
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "40008009",
+     "1405C80001000600003C5A0A002800000000",
+     "00000088",
+     "00006000",
+     "00004000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 648,
+    "Free": 352,
+    "Heap": 20,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "14605E",
+    "FlashFrequency": 40,
+    "FlashMode": "DOUT",
+    "Features": [
+     "0809",
+     "8F9AC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "54000020",
+     "00000080",
+     "00000000"
+    ],
+    "Drivers": "1,2,3,4,!5,!6,7,!8,9,10,12,!16,!18,!19,!20,!21,!22,!24,26,!27,29,!30,!35,!37,!45,62,!68",
+    "Sensors": "1,2,3,4,5,6",
+    "I2CDriver": "7"
+   },
+   "StatusNET": {
+    "Hostname": "Esszimmer",
+    "IPAddress": "192.168.178.76",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "C4:5B:BE:DC:7F:04",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_DC7F04",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 94,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:44Z",
+    "Local": "2026-12-08T07:50:44",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusPTH": {
+    "PowerDelta": 0,
+    "PowerLow": 0,
+    "PowerHigh": 0,
+    "VoltageLow": 0,
+    "VoltageHigh": 0,
+    "CurrentLow": 0,
+    "CurrentHigh": 0,
+    "MaxPower": 0,
+    "MaxPowerHold": 10,
+    "MaxPowerWindow": 30,
+    "MaxEnergy": 0,
+    "MaxEnergyStart": 0
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:44",
+    "Switch1": "OFF",
+    "Switch2": "ON",
+    "ENERGY": {
+     "TotalStartTime": "2022-02-09T15:22:24",
+     "Total": 271.556,
+     "Yesterday": 0.171,
+     "Today": 0.034,
+     "Power": 13,
+     "ApparentPower": 20,
+     "ReactivePower": 15,
+     "Factor": 0.67,
+     "Voltage": 245,
+     "Current": 0.08
+    }
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:44",
+    "Uptime": "434T19:15:50",
+    "UptimeSec": 37566950,
+    "Heap": 19,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 94,
+    "POWER1": "ON",
+    "POWER2": "OFF",
+    "POWER3": "OFF",
+    "Dimmer": 1,
+    "Fade": "OFF",
+    "Speed": 1,
+    "LedTable": "ON",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "74:42:7F:B6:FA:0D",
+     "Channel": 11,
+     "Mode": "11n",
+     "RSSI": 100,
+     "Signal": -50,
+     "LinkCount": 63,
+     "Downtime": "0T06:03:45"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     1088815,
+     1088815,
+     1088815,
+     1088815,
+     1088815,
+     1088815,
+     1088815,
+     1088815,
+     1088815,
+     1088815,
+     1088815,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814,
+     1088814
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF",
+   "Groups": "1,2"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Dimmer": 1
+  },
+  "Fade": {
+   "Fade": "OFF"
+  },
+  "Speed": {
+   "Speed": 1
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "PowerDelta1": 0
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Milfra Smart Module TB41",
+   "GPIO": [
+    576,
+    0,
+    0,
+    225,
+    2688,
+    2656,
+    0,
+    0,
+    2592,
+    193,
+    416,
+    224,
+    192,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "0": "Milfra Smart Module TB41"
+   }
+  }
+ },
+ "Flur2og": {
+  "Status 0": {
+   "Status": {
+    "Module": 1,
+    "DeviceName": "Flur oben",
+    "FriendlyName": [
+     "Flur oben"
+    ],
+    "Topic": "flur2og",
+    "ButtonTopic": "flur2og",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 1,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 1,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://domus1:80/api/arduino/sonoff.ino.bin",
+    "RestartReason": "Software Watchdog",
+    "Uptime": "0T00:19:18",
+    "StartupUTC": "2026-12-08T06:31:27",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 1699,
+    "BCResetTime": "2021-09-28T17:46:44",
+    "SaveCount": 6533,
+    "SaveAddress": "F9000"
+   },
+   "StatusFWR": {
+    "Version": "9.5.0(tasmota)",
+    "BuildDateTime": "2021-06-17T08:26:35",
+    "Boot": 6,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8266EX",
+    "CR": "400/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "domus1",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "40000069",
+     "2805C8000100060000005AFF000000000000",
+     "00000088",
+     "00006000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 607,
+    "Free": 396,
+    "Heap": 23,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "14405E",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8FDAC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "00000020"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "Flur2og",
+    "IPAddress": "192.168.178.113",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer": "192.168.178.5",
+    "Mac": "68:C6:3A:80:8E:A7",
+    "Webserver": 2,
+    "WifiConfig": 2,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_808EA7",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 1,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:45",
+    "Local": "2026-12-08T06:50:45",
+    "StartDST": "2025-12-27T00:00:00",
+    "EndDST": "2025-12-27T00:00:00",
+    "Timezone": 99,
+    "Sunrise": "05:47",
+    "Sunset": "17:54"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T06:50:45",
+    "Switch1": "OFF"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T06:50:45",
+    "Uptime": "0T00:19:18",
+    "UptimeSec": 1158,
+    "Heap": 23,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 1,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "2C:91:AB:02:90:0D",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 100,
+     "Signal": -21,
+     "LinkCount": 1,
+     "Downtime": "0T00:00:03"
+    }
+   },
+   "StatusSTK": {
+    "Exception": 4,
+    "Reason": "Software Watchdog",
+    "EPC": [
+     "4024b61a",
+     "00000000",
+     "00000000"
+    ],
+    "EXCVADDR": "00000000",
+    "DEPC": "00000000",
+    "CallChain": [
+     "4024f501",
+     "4024b6fd",
+     "4024f544",
+     "40246d9c",
+     "40247214",
+     "40207f7c",
+     "4024f544",
+     "401018eb",
+     "40101b73",
+     "4028aaab",
+     "4024578a",
+     "40245b35",
+     "40248200",
+     "4024830b",
+     "40245b9c",
+     "4020815a",
+     "40248e91",
+     "4028e9ba",
+     "40227fc3",
+     "4024f5b8",
+     "40282a55",
+     "4028e9ba",
+     "4021dafc",
+     "40280e04",
+     "40280ddc",
+     "40229a2e",
+     "40216ab9",
+     "40228811",
+     "40245b35",
+     "401018eb",
+     "40101b73"
+    ]
+   }
+  },
+  "PulseTime": {
+   "PulseTime1": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime2": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime3": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime4": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime5": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime6": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime7": {
+    "Set": 0,
+    "Remaining": 0
+   },
+   "PulseTime8": {
+    "Set": 0,
+    "Remaining": 0
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer2": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer3": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer4": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer5": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer6": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer7": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer8": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer9": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer10": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer11": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer12": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer13": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer14": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer15": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   },
+   "Timer16": {
+    "Enable": 1,
+    "Mode": 3,
+    "Time": "34:07",
+    "Window": 15,
+    "Days": "1111111",
+    "Repeat": 1,
+    "Output": 16,
+    "Action": 3
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "ON"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "OFF"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Generic",
+   "GPIO": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "1": "Sonoff Basic"
+   }
+  }
+ },
+ "HWR2": {
+  "Status 0": {
+   "Status": {
+    "Module": 39,
+    "DeviceName": "hwr2",
+    "FriendlyName": [
+     "M\u00fclltonnen",
+     "Schuppen"
+    ],
+    "Topic": "hwr2",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     15,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 1,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Software/System restart",
+    "Uptime": "15T13:29:06",
+    "StartupUTC": "2026-11-22T17:21:40",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 251,
+    "BCResetTime": "2020-12-21T23:48:29",
+    "SaveCount": 2833,
+    "SaveAddress": "F9000"
+   },
+   "StatusFWR": {
+    "Version": "11.1.0(tasmota)",
+    "BuildDateTime": "2022-04-13T06:40:42",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285",
+    "CR": "370/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     ""
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "40008029",
+     "2805C80001000600003C5A0A000000000000",
+     "00000088",
+     "00006000",
+     "00004001"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 626,
+    "Free": 376,
+    "Heap": 21,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8FDAC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "04000020"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45,56,62",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "HWR2",
+    "IPAddress": "192.168.178.101",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "60:01:94:9F:33:5C",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_9F335C",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 1141,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:46",
+    "Local": "2026-12-08T07:50:46",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:46",
+    "Switch3": "OFF"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:46",
+    "Uptime": "15T13:29:06",
+    "UptimeSec": 1344546,
+    "Heap": 23,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 1141,
+    "POWER1": "OFF",
+    "POWER2": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "98:9B:CB:5D:ED:FA",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 86,
+     "Signal": -57,
+     "LinkCount": 7,
+     "Downtime": "0T00:48:52"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF",
+   "Groups": "1,2"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "ON",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 40,
+    "Free": 471,
+    "Rules": "on Switch1#state do Power1 %value% endon"
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "ON",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 40,
+    "Free": 471,
+    "Rules": "on Switch2#state do Power2 %value% endon"
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "ON"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "ON"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Generic",
+   "GPIO": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "39": "Sonoff Dual R2"
+   }
+  }
+ },
+ "kueche": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "Kueche",
+    "FriendlyName": [
+     "Deckenleuchte"
+    ],
+    "Topic": "kueche",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Software/System restart",
+    "Uptime": "121T12:46:22",
+    "StartupUTC": "2026-08-08T18:04:23",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 31,
+    "BCResetTime": "2022-03-31T14:38:49",
+    "SaveCount": 34995,
+    "SaveAddress": "F7000"
+   },
+   "StatusFWR": {
+    "Version": "11.1.0(tasmota)",
+    "BuildDateTime": "2022-04-13T06:40:42",
+    "Boot": 7,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285",
+    "CR": "351/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     ""
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "40008009",
+     "2805C80001000600003C5A0A000000000000",
+     "00000088",
+     "00006000",
+     "00004000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 626,
+    "Free": 376,
+    "Heap": 20,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8FDAC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "04000020"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45,56,62",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "kueche",
+    "IPAddress": "192.168.178.83",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "70:03:9F:65:10:BE",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_6510BE",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 19,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:45",
+    "Local": "2026-12-08T07:50:45",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:45",
+    "Switch1": "OFF"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:45",
+    "Uptime": "121T12:46:22",
+    "UptimeSec": 10500382,
+    "Heap": 19,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 19,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "74:42:7F:B6:FA:0D",
+     "Channel": 11,
+     "Mode": "11n",
+     "RSSI": 70,
+     "Signal": -65,
+     "LinkCount": 10,
+     "Downtime": "0T05:34:32"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Sonoff MINIR2",
+   "GPIO": [
+    32,
+    0,
+    0,
+    0,
+    160,
+    0,
+    0,
+    0,
+    224,
+    544,
+    0,
+    0,
+    0,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 1
+  },
+  "Module": {
+   "Module": {
+    "0": "Sonoff MINIR2"
+   }
+  }
+ },
+ "kuehlschrank": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "K\u00fchlschrank",
+    "FriendlyName": [
+     "K\u00fchlschrank"
+    ],
+    "Topic": "kuehlschrank",
+    "ButtonTopic": "0",
+    "Power": "1",
+    "PowerLock": "0",
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0,
+    "StatusRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Software/System restart",
+    "Uptime": "5T22:49:33",
+    "StartupUTC": "2026-12-02T08:01:11",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 245,
+    "BCResetTime": "2022-12-13T13:59:07",
+    "SaveCount": 2352,
+    "SaveAddress": "F8000"
+   },
+   "StatusFWR": {
+    "Version": "14.4.1(release-tasmota)",
+    "BuildDateTime": "2024-12-15T13:29:54",
+    "Boot": 31,
+    "Core": "2_7_8",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285N08",
+    "CR": "387/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "0000A009",
+     "2805C80001000600003C5A0A192800000000",
+     "00000088",
+     "00006000",
+     "00004000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 652,
+    "Free": 348,
+    "Heap": 19,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": "DOUT",
+    "Features": [
+     "0809",
+     "8F9AC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "54000020",
+     "00000080",
+     "00000000"
+    ],
+    "Drivers": "1,2,3,!4,!5,!6,7,!8,9,10,12,!16,!18,!19,!20,!21,!22,!24,26,!27,29,!30,!35,!37,!45,62,!68",
+    "Sensors": "1,2,3,4,5,6",
+    "I2CDriver": "7"
+   },
+   "StatusNET": {
+    "Hostname": "kuehlschrank",
+    "IPAddress": "192.168.178.92",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "70:03:9F:3D:BA:ED",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 2,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_3DBAED",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 1,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:44Z",
+    "Local": "2026-12-08T07:50:44",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusPTH": {
+    "PowerDelta": 0,
+    "PowerLow": 0,
+    "PowerHigh": 0,
+    "VoltageLow": 0,
+    "VoltageHigh": 0,
+    "CurrentLow": 0,
+    "CurrentHigh": 0,
+    "MaxPower": 0,
+    "MaxPowerHold": 10,
+    "MaxPowerWindow": 30,
+    "MaxEnergy": 0,
+    "MaxEnergyStart": 0
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:44",
+    "ENERGY": {
+     "TotalStartTime": "2022-12-13T13:59:07",
+     "Total": 1940.371,
+     "Yesterday": 0.923,
+     "Today": 0.289,
+     "Power": 42,
+     "ApparentPower": 56,
+     "ReactivePower": 37,
+     "Factor": 0.75,
+     "Voltage": 227,
+     "Current": 0.248
+    }
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:44",
+    "Uptime": "5T22:49:33",
+    "UptimeSec": 514173,
+    "Heap": 19,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 1,
+    "POWER": "ON",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "74:42:7F:B6:FA:0D",
+     "Channel": 11,
+     "Mode": "11n",
+     "RSSI": 70,
+     "Signal": -65,
+     "LinkCount": 1,
+     "Downtime": "0T00:00:27"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown",
+   "Input": "SHUTTERMODE"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown",
+   "Input": "DIMMER"
+  },
+  "Fade": {
+   "Command": "Unknown",
+   "Input": "FADE"
+  },
+  "Speed": {
+   "Command": "Unknown",
+   "Input": "SPEED"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "PowerDelta1": 0
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "ON"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Plug",
+   "GPIO": [
+    0,
+    0,
+    0,
+    2624,
+    32,
+    320,
+    0,
+    0,
+    224,
+    2720,
+    2656,
+    0,
+    0,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "0": "Plug"
+   }
+  }
+ },
+ "lavalampe": {
+  "Status 0": {
+   "Status": {
+    "Module": 1,
+    "DeviceName": "Lavalampe",
+    "FriendlyName": [
+     "Lavalampe"
+    ],
+    "Topic": "lavalampe",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Software/System restart",
+    "Uptime": "434T19:15:51",
+    "StartupUTC": "2025-09-29T11:34:54",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 4269,
+    "BCResetTime": "2023-10-18T21:52:39",
+    "SaveCount": 6420,
+    "SaveAddress": "FB000"
+   },
+   "StatusFWR": {
+    "Version": "11.1.0.1(tasmota)",
+    "BuildDateTime": "2022-04-18T07:16:55",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285",
+    "CR": "350/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     ""
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "00028009",
+     "2805C80001000600003C5A0A190000000000",
+     "00000288",
+     "00006000",
+     "00004000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 626,
+    "Free": 376,
+    "Heap": 20,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8FDAC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "04000020"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45,62",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "lavalampe",
+    "IPAddress": "192.168.178.114",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "84:0D:8E:56:59:C0",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_5659C0",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 85,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:45",
+    "Local": "2026-12-08T07:50:45",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:45"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:45",
+    "Uptime": "434T19:15:51",
+    "UptimeSec": 37566951,
+    "Heap": 22,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 85,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "2C:91:AB:02:90:0D",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 92,
+     "Signal": -54,
+     "LinkCount": 55,
+     "Downtime": "0T00:06:33"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458,
+     1087458
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Generic",
+   "GPIO": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "1": "Sonoff Basic"
+   }
+  }
+ },
+ "schreibtisch": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "Schreibtisch",
+    "FriendlyName": [
+     "Schreibtisch"
+    ],
+    "Topic": "radiator",
+    "ButtonTopic": "0",
+    "Power": 1,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Software/System restart",
+    "Uptime": "47T11:50:45",
+    "StartupUTC": "2026-10-21T19:00:00",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 99,
+    "BCResetTime": "2022-12-13T13:50:52",
+    "SaveCount": 1871,
+    "SaveAddress": "F5000"
+   },
+   "StatusFWR": {
+    "Version": "12.1.0(EU Plug by MJ)",
+    "BuildDateTime": "2022-11-03T06:39:32",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285",
+    "CR": "375/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen.ax"
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "0000A009",
+     "2805C80001000600003C5A0A192800000000",
+     "00000088",
+     "00006000",
+     "00004000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 540,
+    "Free": 460,
+    "Heap": 24,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8F100783",
+     "04108001",
+     "0000000F",
+     "010013C0",
+     "80004000",
+     "00004000",
+     "00000000",
+     "04000020",
+     "00000000"
+    ],
+    "Drivers": "1,2,3,4,7,9,10,12,16,20,21,35,62",
+    "Sensors": "1,2,3"
+   },
+   "StatusNET": {
+    "Hostname": "schreibtisch",
+    "IPAddress": "192.168.178.112",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "70:03:9F:3D:C1:E5",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 2,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_3DC1E5",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 5,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:45",
+    "Local": "2026-12-08T07:50:45",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusPTH": {
+    "PowerDelta": [
+     0,
+     0,
+     0
+    ],
+    "PowerLow": 0,
+    "PowerHigh": 0,
+    "VoltageLow": 0,
+    "VoltageHigh": 0,
+    "CurrentLow": 0,
+    "CurrentHigh": 0
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:45",
+    "ENERGY": {
+     "TotalStartTime": "2022-12-13T13:50:52",
+     "Total": 1686.252,
+     "Yesterday": 0.465,
+     "Today": 0.143,
+     "Power": 21,
+     "ApparentPower": 37,
+     "ReactivePower": 30,
+     "Factor": 0.58,
+     "Voltage": 233,
+     "Current": 0.157
+    }
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:45",
+    "Uptime": "47T11:50:45",
+    "UptimeSec": 4103445,
+    "Heap": 24,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 5,
+    "POWER": "ON",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "2C:91:AB:02:90:0D",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 84,
+     "Signal": -58,
+     "LinkCount": 2,
+     "Downtime": "0T00:00:09"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674,
+     191674
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "PowerDelta1": 0
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "ON"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Plug",
+   "GPIO": [
+    0,
+    0,
+    0,
+    2624,
+    32,
+    320,
+    0,
+    0,
+    224,
+    2720,
+    2656,
+    0,
+    0,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "0": "Plug"
+   }
+  }
+ },
+ "roterstern": {
+  "Status 0": {
+   "Status": {
+    "Module": 18,
+    "DeviceName": "Roter Stern",
+    "FriendlyName": [
+     "Roter Stern"
+    ],
+    "Topic": "roterstern",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Software/System restart",
+    "Uptime": "434T19:15:54",
+    "StartupUTC": "2025-09-29T11:34:54",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 72,
+    "BCResetTime": "2020-12-11T15:55:47",
+    "SaveCount": 7916,
+    "SaveAddress": "FB000"
+   },
+   "StatusFWR": {
+    "Version": "9.5.0(tasmota)",
+    "BuildDateTime": "2021-06-17T08:26:35",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8266EX",
+    "CR": "385/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "40008009",
+     "2805C8000100060000005A0A000000000000",
+     "00000088",
+     "00006000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 607,
+    "Free": 396,
+    "Heap": 21,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 4096,
+    "FlashChipId": "1640C8",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8FDAC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "00000020"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "roterstern",
+    "IPAddress": "192.168.178.88",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer": "192.168.178.5",
+    "Mac": "80:7D:3A:29:87:A1",
+    "Webserver": 2,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_2987A1",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 111,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:48",
+    "Local": "2026-12-08T07:50:48",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:48"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:48",
+    "Uptime": "434T19:15:54",
+    "UptimeSec": 37566954,
+    "Heap": 21,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 111,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "74:42:7F:B6:FA:0D",
+     "Channel": 11,
+     "Mode": "11n",
+     "RSSI": 68,
+     "Signal": -66,
+     "LinkCount": 89,
+     "Downtime": "0T05:59:19"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime1": {
+    "Set": 0,
+    "Remaining": 1088362
+   },
+   "PulseTime2": {
+    "Set": 0,
+    "Remaining": 1088362
+   },
+   "PulseTime3": {
+    "Set": 0,
+    "Remaining": 1088362
+   },
+   "PulseTime4": {
+    "Set": 0,
+    "Remaining": 1088362
+   },
+   "PulseTime5": {
+    "Set": 0,
+    "Remaining": 1088362
+   },
+   "PulseTime6": {
+    "Set": 0,
+    "Remaining": 1088362
+   },
+   "PulseTime7": {
+    "Set": 0,
+    "Remaining": 1088362
+   },
+   "PulseTime8": {
+    "Set": 0,
+    "Remaining": 1088362
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Generic",
+   "GPIO": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "18": "Generic"
+   }
+  }
+ },
+ "stehlampe": {
+  "Status 0": {
+   "Status": {
+    "Module": 45,
+    "DeviceName": "Stehlampe",
+    "FriendlyName": [
+     "Stehlampe"
+    ],
+    "Topic": "stehlampe",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 0,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0,
+    "StatusRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Software/System restart",
+    "Uptime": "121T12:48:29",
+    "StartupUTC": "2026-08-08T18:02:19",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 3708,
+    "BCResetTime": "2023-10-19T10:32:26",
+    "SaveCount": 3712,
+    "SaveAddress": "F8000"
+   },
+   "StatusFWR": {
+    "Version": "13.1.0(tasmota)",
+    "BuildDateTime": "2023-08-15T07:58:36",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8266EX",
+    "CR": "358/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     ""
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "40008009",
+     "2805C80001000600003C5A0A002800000000",
+     "00000088",
+     "00006000",
+     "00004000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 634,
+    "Free": 368,
+    "Heap": 18,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "1440A1",
+    "FlashFrequency": 40,
+    "FlashMode": "DOUT",
+    "Features": [
+     "00000809",
+     "8F9AC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "54000020",
+     "00000080"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45,62,68",
+    "Sensors": "1,2,3,4,5,6",
+    "I2CDriver": "7"
+   },
+   "StatusNET": {
+    "Hostname": "stehlampe",
+    "IPAddress": "192.168.178.84",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "68:C6:3A:B2:2E:98",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_B22E98",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 13,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:48",
+    "Local": "2026-12-08T07:50:48",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusPTH": {
+    "PowerDelta": [
+     0,
+     0,
+     0
+    ],
+    "PowerLow": 0,
+    "PowerHigh": 0,
+    "VoltageLow": 0,
+    "VoltageHigh": 0,
+    "CurrentLow": 0,
+    "CurrentHigh": 0
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:48",
+    "ENERGY": {
+     "TotalStartTime": "2023-10-19T10:32:26",
+     "Total": 13.581,
+     "Yesterday": 0.024,
+     "Today": 0.012,
+     "Power": 0,
+     "ApparentPower": 0,
+     "ReactivePower": 0,
+     "Factor": 0.0,
+     "Voltage": 0,
+     "Current": 0.0
+    }
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:48",
+    "Uptime": "121T12:48:29",
+    "UptimeSec": 10500509,
+    "Heap": 18,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 13,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "74:42:7F:B6:FA:0D",
+     "Channel": 11,
+     "Mode": "11n",
+     "RSSI": 100,
+     "Signal": -35,
+     "LinkCount": 9,
+     "Downtime": "0T05:40:54"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "PowerDelta1": 0
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Ablue",
+   "GPIO": [
+    321,
+    0,
+    320,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    32,
+    0,
+    224,
+    0,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "45": "BlitzWolf SHP"
+   }
+  }
+ },
+ "hwr": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "hwr",
+    "FriendlyName": [
+     "HWR Deckenlicht",
+     "HWR Steckdose vorne"
+    ],
+    "Topic": "tasmota_E238F7",
+    "ButtonTopic": "0",
+    "Power": "10",
+    "PowerLock": "00",
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0,
+    "StatusRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Software/System restart",
+    "Uptime": "47T10:34:33",
+    "StartupUTC": "2026-10-21T20:16:16",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 99,
+    "BCResetTime": "2023-03-20T15:23:08",
+    "SaveCount": 30899,
+    "SaveAddress": "FA000"
+   },
+   "StatusFWR": {
+    "Version": "14.3.0(release-tasmota)",
+    "BuildDateTime": "2024-10-15T08:18:01",
+    "Boot": 31,
+    "Core": "2_7_7",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8266EX",
+    "CR": "419/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     ""
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "00008009",
+     "2805C80001000600003C5A0A192800000000",
+     "00000088",
+     "00006000",
+     "00004000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 649,
+    "Free": 352,
+    "Heap": 20,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "1440C8",
+    "FlashFrequency": 40,
+    "FlashMode": "DOUT",
+    "Features": [
+     "0809",
+     "8F9AC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "54000020",
+     "00000080",
+     "00000000"
+    ],
+    "Drivers": "1,2,3,!4,!5,!6,7,!8,9,10,12,!16,!18,!19,!20,!21,!22,!24,26,!27,29,!30,!35,!37,!45,62,!68",
+    "Sensors": "1,2,3,4,5,6",
+    "I2CDriver": "7"
+   },
+   "StatusNET": {
+    "Hostname": "hwr",
+    "IPAddress": "192.168.178.170",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "8C:AA:B5:E2:38:F7",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_E238F7",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 2673,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:49Z",
+    "Local": "2026-12-08T07:50:49",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusPTH": {
+    "PowerDelta": 0,
+    "PowerLow": 0,
+    "PowerHigh": 0,
+    "VoltageLow": 0,
+    "VoltageHigh": 0,
+    "CurrentLow": 0,
+    "CurrentHigh": 0,
+    "MaxPower": 0,
+    "MaxPowerHold": 10,
+    "MaxPowerWindow": 30,
+    "MaxEnergy": 0,
+    "MaxEnergyStart": 0
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:49",
+    "Switch1": "ON",
+    "Switch2": "ON",
+    "ENERGY": {
+     "TotalStartTime": "2023-03-20T15:23:08",
+     "Total": 1478.409,
+     "Yesterday": 4.964,
+     "Today": 1.699,
+     "Power": 10,
+     "ApparentPower": 22,
+     "ReactivePower": 20,
+     "Factor": 0.44,
+     "Voltage": 252,
+     "Current": 0.088
+    }
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:49",
+    "Uptime": "47T10:34:33",
+    "UptimeSec": 4098873,
+    "Heap": 22,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 2673,
+    "POWER1": "OFF",
+    "POWER2": "ON",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "98:9B:CB:5D:ED:FA",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 100,
+     "Signal": -42,
+     "LinkCount": 11,
+     "Downtime": "0T00:01:37"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312,
+     196312
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF",
+   "Groups": "1,2"
+  },
+  "ShutterMode": {
+   "Command": "Unknown",
+   "Input": "SHUTTERMODE"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown",
+   "Input": "DIMMER"
+  },
+  "Fade": {
+   "Command": "Unknown",
+   "Input": "FADE"
+  },
+  "Speed": {
+   "Command": "Unknown",
+   "Input": "SPEED"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "PowerDelta1": 0
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Milfra Smart Module TB41",
+   "GPIO": [
+    576,
+    0,
+    0,
+    225,
+    2688,
+    2656,
+    0,
+    0,
+    2592,
+    193,
+    0,
+    224,
+    192,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "0": "Milfra Smart Module TB41"
+   }
+  }
+ },
+ "Treppenhaus": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "Treppenhaus",
+    "FriendlyName": [
+     "Treppenhaus"
+    ],
+    "Topic": "treppenhaus",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0,
+    "StatusRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Power On",
+    "Uptime": "335T15:29:08",
+    "StartupUTC": "2026-01-06T15:21:41",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 31,
+    "BCResetTime": "2022-03-31T15:23:19",
+    "SaveCount": 28507,
+    "SaveAddress": "F8000"
+   },
+   "StatusFWR": {
+    "Version": "12.2.0(tasmota)",
+    "BuildDateTime": "2022-10-17T08:39:23",
+    "Boot": 7,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285",
+    "CR": "390/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "40008009",
+     "2805C80001000600003C5A0A002800000000",
+     "00000088",
+     "00006000",
+     "00004000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 626,
+    "Free": 376,
+    "Heap": 21,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": "DOUT",
+    "Features": [
+     "00000809",
+     "8F9AC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "54000020",
+     "00000000"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45,62",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "Treppenhaus",
+    "IPAddress": "192.168.178.102",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "70:03:9F:66:6A:4C",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_666A4C",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 104,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:49",
+    "Local": "2026-12-08T07:50:49",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:49",
+    "Switch1": "OFF"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:49",
+    "Uptime": "335T15:29:08",
+    "UptimeSec": 28999748,
+    "Heap": 23,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 104,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "2C:91:AB:02:90:0D",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 54,
+     "Signal": -73,
+     "LinkCount": 45,
+     "Downtime": "0T00:23:46"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     400,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290,
+     1065290
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Sonoff MINIR2",
+   "GPIO": [
+    32,
+    0,
+    0,
+    0,
+    160,
+    0,
+    0,
+    0,
+    224,
+    544,
+    0,
+    0,
+    0,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 1
+  },
+  "Module": {
+   "Module": {
+    "0": "Sonoff MINIR2"
+   }
+  }
+ },
+ "trockner": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "Trockner",
+    "FriendlyName": [
+     "Trocker-Main",
+     ""
+    ],
+    "Topic": "trockner",
+    "ButtonTopic": "0",
+    "Power": "01",
+    "PowerLock": "00",
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0,
+    "StatusRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 4800,
+    "SerialConfig": "8E1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://thehackbox.org/tasmota/release/tasmota.bin",
+    "RestartReason": "Software/System restart",
+    "Uptime": "47T10:31:02",
+    "StartupUTC": "2026-10-21T20:19:46",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 79,
+    "BCResetTime": "2021-09-29T08:01:46",
+    "SaveCount": 61081,
+    "SaveAddress": "FB000"
+   },
+   "StatusFWR": {
+    "Version": "14.4.1(release-tasmota)",
+    "BuildDateTime": "2024-12-15T13:29:54",
+    "Boot": 31,
+    "Core": "2_7_8",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285N08",
+    "CR": "387/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 0,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 30,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "00028009",
+     "2805C80001000680003C5A0A002800000000",
+     "00000288",
+     "00006000",
+     "00004000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 652,
+    "Free": 348,
+    "Heap": 18,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": "DOUT",
+    "Features": [
+     "0809",
+     "8F9AC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "54000020",
+     "00000080",
+     "00000000"
+    ],
+    "Drivers": "1,2,3,!4,!5,!6,7,!8,9,10,12,!16,!18,!19,!20,!21,!22,!24,26,!27,29,!30,!35,!37,!45,62,!68",
+    "Sensors": "1,2,3,4,5,6",
+    "I2CDriver": "7"
+   },
+   "StatusNET": {
+    "Hostname": "trockner",
+    "IPAddress": "192.168.178.99",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "DC:4F:22:9D:25:40",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_9D2540",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 2727,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:48Z",
+    "Local": "2026-12-08T07:50:48",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusPTH": {
+    "PowerDelta": 0,
+    "PowerLow": 0,
+    "PowerHigh": 0,
+    "VoltageLow": 0,
+    "VoltageHigh": 0,
+    "CurrentLow": 0,
+    "CurrentHigh": 0,
+    "MaxPower": 0,
+    "MaxPowerHold": 10,
+    "MaxPowerWindow": 30,
+    "MaxEnergy": 0,
+    "MaxEnergyStart": 0
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:48",
+    "ENERGY": {
+     "TotalStartTime": "2021-09-29T07:37:24",
+     "Total": 1149.066,
+     "Yesterday": 0.07,
+     "Today": 0.023,
+     "Power": 3,
+     "ApparentPower": 8,
+     "ReactivePower": 7,
+     "Factor": 0.38,
+     "Voltage": 231,
+     "Current": 0.034
+    }
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:48",
+    "Uptime": "47T10:31:02",
+    "UptimeSec": 4098662,
+    "Heap": 20,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 2727,
+    "POWER1": "ON",
+    "POWER2": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "98:9B:CB:5D:ED:FA",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 88,
+     "Signal": -56,
+     "LinkCount": 14,
+     "Downtime": "0T11:01:28"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329,
+     196329
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF",
+   "Groups": "1,2"
+  },
+  "ShutterMode": {
+   "Command": "Unknown",
+   "Input": "SHUTTERMODE"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown",
+   "Input": "DIMMER"
+  },
+  "Fade": {
+   "Command": "Unknown",
+   "Input": "FADE"
+  },
+  "Speed": {
+   "Command": "Unknown",
+   "Input": "SPEED"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "PowerDelta1": 0
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "SHP5",
+   "GPIO": [
+    321,
+    3072,
+    320,
+    3104,
+    1,
+    225,
+    0,
+    0,
+    1,
+    1,
+    224,
+    1,
+    32,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "0": "SHP5"
+   }
+  }
+ },
+ "waschmaschine": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "Waschmaschine",
+    "FriendlyName": [
+     "Waschmaschine-Main",
+     ""
+    ],
+    "Topic": "waschmaschine",
+    "ButtonTopic": "0",
+    "Power": "01",
+    "PowerLock": "00",
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0,
+    "StatusRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 4800,
+    "SerialConfig": "8E1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin",
+    "RestartReason": "Software/System restart",
+    "Uptime": "47T11:04:38",
+    "StartupUTC": "2026-10-21T19:46:11",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 90,
+    "BCResetTime": "2021-09-29T08:01:46",
+    "SaveCount": 28952,
+    "SaveAddress": "F9000"
+   },
+   "StatusFWR": {
+    "Version": "14.4.1(release-tasmota)",
+    "BuildDateTime": "2024-12-15T13:29:54",
+    "Boot": 31,
+    "Core": "2_7_8",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285N08",
+    "CR": "409/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 0,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 30,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "00008009",
+     "2805C80001000680003C5A0A002800000000",
+     "00000088",
+     "00006000",
+     "00004000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 652,
+    "Free": 348,
+    "Heap": 20,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": "DOUT",
+    "Features": [
+     "0809",
+     "8F9AC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "54000020",
+     "00000080",
+     "00000000"
+    ],
+    "Drivers": "1,2,3,!4,!5,!6,7,!8,9,10,12,!16,!18,!19,!20,!21,!22,!24,26,!27,29,!30,!35,!37,!45,62,!68",
+    "Sensors": "1,2,3,4,5,6",
+    "I2CDriver": "7"
+   },
+   "StatusNET": {
+    "Hostname": "waschmaschine",
+    "IPAddress": "192.168.178.100",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "DC:4F:22:9C:72:EB",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_9C72EB",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 2796,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:49Z",
+    "Local": "2026-12-08T07:50:49",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusPTH": {
+    "PowerDelta": 0,
+    "PowerLow": 0,
+    "PowerHigh": 0,
+    "VoltageLow": 0,
+    "VoltageHigh": 0,
+    "CurrentLow": 0,
+    "CurrentHigh": 0,
+    "MaxPower": 0,
+    "MaxPowerHold": 10,
+    "MaxPowerWindow": 30,
+    "MaxEnergy": 0,
+    "MaxEnergyStart": 0
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:49",
+    "ENERGY": {
+     "TotalStartTime": "2021-09-29T07:37:24",
+     "Total": 1820.11,
+     "Yesterday": 0.0,
+     "Today": 0.0,
+     "Power": 0,
+     "ApparentPower": 0,
+     "ReactivePower": 0,
+     "Factor": 0.0,
+     "Voltage": 235,
+     "Current": 0.0
+    }
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:49",
+    "Uptime": "47T11:04:38",
+    "UptimeSec": 4100678,
+    "Heap": 22,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 2796,
+    "POWER1": "ON",
+    "POWER2": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "98:9B:CB:5D:ED:FA",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 94,
+     "Signal": -53,
+     "LinkCount": 12,
+     "Downtime": "0T10:54:38"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366,
+     194366
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF",
+   "Groups": "1,2"
+  },
+  "ShutterMode": {
+   "Command": "Unknown",
+   "Input": "SHUTTERMODE"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown",
+   "Input": "DIMMER"
+  },
+  "Fade": {
+   "Command": "Unknown",
+   "Input": "FADE"
+  },
+  "Speed": {
+   "Command": "Unknown",
+   "Input": "SPEED"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "PowerDelta1": 0
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "SHP5",
+   "GPIO": [
+    321,
+    3072,
+    320,
+    3104,
+    1,
+    225,
+    0,
+    0,
+    1,
+    1,
+    224,
+    1,
+    32,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "0": "SHP5"
+   }
+  }
+ },
+ "wohnzimmer": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "Wohnzimmer",
+    "FriendlyName": [
+     "Wohnzimmer Links",
+     "Wohnzimmer Rechts",
+     "Wohnzimmer Summer"
+    ],
+    "Topic": "wohnzimmer",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     3,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 0,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 0,
+    "InfoRetain": 0,
+    "StateRetain": 0,
+    "StatusRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://ota.tasmota.com/tasmota/release/tasmota.bin.gz",
+    "RestartReason": "Software/System restart",
+    "Uptime": "7T13:23:54",
+    "StartupUTC": "2026-11-30T17:26:54",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 55,
+    "BCResetTime": "2022-05-21T09:02:56",
+    "SaveCount": 19530,
+    "SaveAddress": "F4000"
+   },
+   "StatusFWR": {
+    "Version": "13.2.0(tasmota)",
+    "BuildDateTime": "2023-10-19T09:02:07",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8266EX",
+    "CR": "470/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 10,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "4000800B",
+     "2805C80001000600003C5A0A192800000000",
+     "00000088",
+     "00006000",
+     "00004000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 635,
+    "Free": 368,
+    "Heap": 20,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "14605E",
+    "FlashFrequency": 40,
+    "FlashMode": "DOUT",
+    "Features": [
+     "00000809",
+     "8F9AC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "54000020",
+     "00000080"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45,62,68",
+    "Sensors": "1,2,3,4,5,6",
+    "I2CDriver": "7"
+   },
+   "StatusNET": {
+    "Hostname": "wohnzimmer",
+    "IPAddress": "192.168.178.85",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer1": "192.168.178.5",
+    "DNSServer2": "0.0.0.0",
+    "Mac": "C4:5B:BE:DB:F9:B5",
+    "Webserver": 2,
+    "HTTP_API": 1,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_DBF9B5",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 2,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:48",
+    "Local": "2026-12-08T07:50:48",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusPTH": {
+    "PowerDelta": [
+     0,
+     0,
+     0
+    ],
+    "PowerLow": 0,
+    "PowerHigh": 0,
+    "VoltageLow": 0,
+    "VoltageHigh": 0,
+    "CurrentLow": 0,
+    "CurrentHigh": 0
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:48",
+    "Switch1": "ON",
+    "Switch2": "ON",
+    "ENERGY": {
+     "TotalStartTime": "2022-05-21T09:02:56",
+     "Total": 1922.7,
+     "Yesterday": 1.55,
+     "Today": 0.62,
+     "Power": 0,
+     "ApparentPower": 0,
+     "ReactivePower": 0,
+     "Factor": 0.0,
+     "Voltage": 0,
+     "Current": 0.0
+    }
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:48",
+    "Uptime": "7T13:23:54",
+    "UptimeSec": 653034,
+    "Heap": 22,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 2,
+    "POWER1": "OFF",
+    "POWER2": "OFF",
+    "POWER3": "OFF",
+    "Dimmer": 100,
+    "Fade": "OFF",
+    "Speed": 1,
+    "LedTable": "ON",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "74:42:7F:B6:FA:0D",
+     "Channel": 11,
+     "Mode": "11n",
+     "RSSI": 94,
+     "Signal": -53,
+     "LinkCount": 2,
+     "Downtime": "0T00:00:14"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF",
+   "Groups": "1,2"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Dimmer": 100
+  },
+  "Fade": {
+   "Fade": "OFF"
+  },
+  "Speed": {
+   "Speed": 1
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "PowerDelta1": 0
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "ON"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Milfra Smart Module TB41 reversed switch",
+   "GPIO": [
+    576,
+    0,
+    0,
+    225,
+    2688,
+    2656,
+    0,
+    0,
+    2592,
+    193,
+    416,
+    224,
+    192,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 18
+  },
+  "Module": {
+   "Module": {
+    "0": "Milfra Smart Module TB41 reversed switch"
+   }
+  }
+ },
+ "Hofbeleuchtung": {
+  "Status 0": {
+   "Status": {
+    "Module": 0,
+    "DeviceName": "Hofbeleuchtung",
+    "FriendlyName": [
+     "Hofbeleuchtung"
+    ],
+    "Topic": "wohnzimmerrechts",
+    "ButtonTopic": "0",
+    "Power": 0,
+    "PowerOnState": 3,
+    "LedState": 1,
+    "LedMask": "FFFF",
+    "SaveData": 1,
+    "SaveState": 1,
+    "SwitchTopic": "0",
+    "SwitchMode": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ButtonRetain": 1,
+    "SwitchRetain": 0,
+    "SensorRetain": 0,
+    "PowerRetain": 1,
+    "InfoRetain": 0,
+    "StateRetain": 0
+   },
+   "StatusPRM": {
+    "Baudrate": 115200,
+    "SerialConfig": "8N1",
+    "GroupTopic": "tasmotas",
+    "OtaUrl": "http://thehackbox.org/tasmota/release/sonoff.bin",
+    "RestartReason": "Power On",
+    "Uptime": "86T23:01:24",
+    "StartupUTC": "2026-09-12T07:49:25",
+    "Sleep": 50,
+    "CfgHolder": 4617,
+    "BootCount": 63,
+    "BCResetTime": "2021-09-26T18:17:38",
+    "SaveCount": 29539,
+    "SaveAddress": "F8000"
+   },
+   "StatusFWR": {
+    "Version": "9.5.0(tasmota)",
+    "BuildDateTime": "2021-06-17T08:26:35",
+    "Boot": 31,
+    "Core": "2_7_4_9",
+    "SDK": "2.2.2-dev(38a443e)",
+    "CpuFrequency": 80,
+    "Hardware": "ESP8285",
+    "CR": "398/699"
+   },
+   "StatusLOG": {
+    "SerialLog": 2,
+    "WebLog": 2,
+    "MqttLog": 0,
+    "SysLog": 0,
+    "LogHost": "",
+    "LogPort": 514,
+    "SSId": [
+     "mohnen.net",
+     "mohnen-fast.net"
+    ],
+    "TelePeriod": 300,
+    "Resolution": "558180C0",
+    "SetOption": [
+     "40028069",
+     "2805C8000100060000005A0A000000000000",
+     "00000288",
+     "00006000",
+     "00000000"
+    ]
+   },
+   "StatusMEM": {
+    "ProgramSize": 607,
+    "Free": 396,
+    "Heap": 22,
+    "ProgramFlashSize": 1024,
+    "FlashSize": 1024,
+    "FlashChipId": "144051",
+    "FlashFrequency": 40,
+    "FlashMode": 3,
+    "Features": [
+     "00000809",
+     "8FDAC787",
+     "04368001",
+     "000000CF",
+     "010013C0",
+     "C000F981",
+     "00004004",
+     "00001000",
+     "00000020"
+    ],
+    "Drivers": "1,2,3,4,5,6,7,8,9,10,12,16,18,19,20,21,22,24,26,27,29,30,35,37,45",
+    "Sensors": "1,2,3,4,5,6"
+   },
+   "StatusNET": {
+    "Hostname": "Hofbeleuchtung",
+    "IPAddress": "192.168.178.78",
+    "Gateway": "192.168.178.1",
+    "Subnetmask": "255.255.255.0",
+    "DNSServer": "192.168.178.5",
+    "Mac": "D8:F1:5B:8E:43:38",
+    "Webserver": 2,
+    "WifiConfig": 4,
+    "WifiPower": 17.0
+   },
+   "StatusMQT": {
+    "MqttHost": "192.168.178.3",
+    "MqttPort": 1883,
+    "MqttClientMask": "DVES_%06X",
+    "MqttClient": "DVES_8E4338",
+    "MqttUser": "DVES_USER",
+    "MqttCount": 228,
+    "MAX_PACKET_SIZE": 1200,
+    "KEEPALIVE": 30,
+    "SOCKET_TIMEOUT": 4
+   },
+   "StatusTIM": {
+    "UTC": "2026-12-08T06:50:49",
+    "Local": "2026-12-08T07:50:49",
+    "StartDST": "2026-03-29T02:00:00",
+    "EndDST": "2026-10-25T03:00:00",
+    "Timezone": 99,
+    "Sunrise": "08:30",
+    "Sunset": "16:53"
+   },
+   "StatusSNS": {
+    "Time": "2026-12-08T07:50:49",
+    "Switch1": "ON"
+   },
+   "StatusSTS": {
+    "Time": "2026-12-08T07:50:49",
+    "Uptime": "86T23:01:24",
+    "UptimeSec": 7513284,
+    "Heap": 24,
+    "SleepMode": "Dynamic",
+    "Sleep": 50,
+    "LoadAvg": 19,
+    "MqttCount": 228,
+    "POWER": "OFF",
+    "Wifi": {
+     "AP": 1,
+     "SSId": "mohnen.net",
+     "BSSId": "98:9B:CB:5D:ED:FA",
+     "Channel": 1,
+     "Mode": "11n",
+     "RSSI": 80,
+     "Signal": -60,
+     "LinkCount": 39,
+     "Downtime": "0T00:06:38"
+    }
+   }
+  },
+  "PulseTime": {
+   "PulseTime1": {
+    "Set": 0,
+    "Remaining": 1076772
+   },
+   "PulseTime2": {
+    "Set": 0,
+    "Remaining": 1076772
+   },
+   "PulseTime3": {
+    "Set": 0,
+    "Remaining": 1076772
+   },
+   "PulseTime4": {
+    "Set": 0,
+    "Remaining": 1076772
+   },
+   "PulseTime5": {
+    "Set": 0,
+    "Remaining": 1076772
+   },
+   "PulseTime6": {
+    "Set": 0,
+    "Remaining": 1076772
+   },
+   "PulseTime7": {
+    "Set": 0,
+    "Remaining": 1076772
+   },
+   "PulseTime8": {
+    "Set": 0,
+    "Remaining": 1076772
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "ShutterMode": {
+   "Command": "Unknown"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Dimmer": {
+   "Command": "Unknown"
+  },
+  "Fade": {
+   "Command": "Unknown"
+  },
+  "Speed": {
+   "Command": "Unknown"
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerDelta": {
+   "Command": "Unknown"
+  },
+  "PowerRetain": {
+   "PowerRetain": "ON"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "Template": {
+   "NAME": "Sonoff Mini",
+   "GPIO": [
+    32,
+    0,
+    0,
+    0,
+    160,
+    0,
+    0,
+    0,
+    224,
+    320,
+    0,
+    0,
+    1,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 1
+  },
+  "Module": {
+   "Module": {
+    "0": "Sonoff Mini"
+   }
+  }
+ },
+ "Dose6": {
+  "Command": {
+   "Command": "Unknown",
+   "Input": "STATUS 0"
+  },
+  "PulseTime": {
+   "PulseTime": {
+    "Set": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "Remaining": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "Timers": {
+   "Timers": "OFF",
+   "Timer1": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer2": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer3": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer4": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer5": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer6": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer7": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer8": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer9": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer10": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer11": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer12": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer13": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer14": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer15": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   },
+   "Timer16": {
+    "Enable": 0,
+    "Mode": 0,
+    "Time": "00:00",
+    "Window": 0,
+    "Days": "0000000",
+    "Repeat": 0,
+    "Output": 1,
+    "Action": 0
+   }
+  },
+  "Interlock": {
+   "Interlock": "OFF"
+  },
+  "Rule1": {
+   "Rule1": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule2": {
+   "Rule2": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Rule3": {
+   "Rule3": {
+    "State": "OFF",
+    "Once": "OFF",
+    "StopOnError": "OFF",
+    "Length": 0,
+    "Free": 511,
+    "Rules": ""
+   }
+  },
+  "Emulation": {
+   "Emulation": 0
+  },
+  "LedState": {
+   "LedState": 1
+  },
+  "BlinkTime": {
+   "BlinkTime": 10
+  },
+  "BlinkCount": {
+   "BlinkCount": 10
+  },
+  "PowerRetain": {
+   "PowerRetain": "OFF"
+  },
+  "SetOption1": {
+   "SetOption1": "OFF"
+  },
+  "SetOption13": {
+   "SetOption13": "OFF"
+  },
+  "SetOption15": {
+   "SetOption15": "ON"
+  },
+  "SetOption16": {
+   "SetOption16": "OFF"
+  },
+  "SetOption19": {
+   "SetOption19": "OFF"
+  },
+  "SetOption65": {
+   "SetOption65": "OFF"
+  },
+  "SetOption73": {
+   "SetOption73": "OFF"
+  },
+  "SetOption114": {
+   "SetOption114": "OFF"
+  },
+  "SetOption116": {
+   "SetOption116": "OFF"
+  },
+  "SetOption117": {
+   "SetOption117": "OFF"
+  },
+  "NAME": {
+   "NAME": "Sonoff S26R2",
+   "GPIO": [
+    32,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    224,
+    320,
+    0,
+    0,
+    0,
+    0
+   ],
+   "FLAG": 0,
+   "BASE": 8
+  },
+  "Module": {
+   "Module": {
+    "0": "Sonoff S26R2"
+   }
+  }
+ }
+}
