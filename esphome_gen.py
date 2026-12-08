@@ -270,6 +270,7 @@ def generate(info, comps, friendly_names=None, api_key=None):
     import base64
     import secrets
     friendly_names = friendly_names or []
+    pts = info.get("pulsetime") or []
     api_key = api_key or base64.b64encode(secrets.token_bytes(32)).decode()
     name = slug(info.get("hostname") or info.get("topic") or info.get("device_name", "device"))
     fname = (info.get("device_name") or friendly_names[0] if friendly_names
@@ -330,12 +331,19 @@ def generate(info, comps, friendly_names=None, api_key=None):
         if fam in ("none", "user"):
             continue
         if fam == "relay":
+            extra = ""
+            pt = (pts[i - 1] if i - 1 < len(pts) else 0) or 0
+            if pt:  # Tasmota PulseTime -> auto-off timer
+                secs = pt - 100 if pt >= 112 else pt / 10
+                extra = ("\n    on_turn_on:\n"
+                         f"      - delay: {secs:g}s\n"
+                         f"      - switch.turn_off: relay_{i}")
             switches.append(
                 "  - platform: gpio\n"
                 f"    name: \"{ent_name}\"\n"
                 f"{_indent(_pin_yaml(pin, inv=c.inv), 4)}\n"
                 f"    id: relay_{i}\n"
-                "    restore_mode: RESTORE_DEFAULT_ON")
+                "    restore_mode: RESTORE_DEFAULT_ON" + extra)
         elif fam in ("button", "switch"):
             pullup = not c.np
             inv = not c.inv  # buttons/switches are active-low unless _i

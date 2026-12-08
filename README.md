@@ -69,6 +69,8 @@ queried over the MQTT command channel instead (`cmnd/<topic>/<cmd>` →
 
 - `FriendlyName[i]` becomes the entity name of relay/PWM channel *i*;
   `DeviceName`/`hostname` becomes the ESPHome `name`/`friendly_name`.
+- `PulseTime<i>` (relay auto-off) becomes
+  `on_turn_on: delay: Ns → switch.turn_off` on the corresponding relay.
 - A `secrets.yaml` stub is written once (SSID prefilled from the device's
   Wi-Fi settings, `wifi_password: "TODO"`) — fill it in before compiling.
 

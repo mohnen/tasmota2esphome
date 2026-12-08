@@ -21,6 +21,8 @@ FIXTURES = [
                      "GPIO": [321, 0, 320, 0, 0, 0, 0, 0, 0, 32, 0, 224, 0, 0],
                      "FLAG": 0, "BASE": 18},
         "friendly": ["Stehlampe"],
+        # PulseTime1=400 -> relay auto-off after 300s (treppenhaus-style)
+        "pulsetime": [400] + [0] * 31,
     },
     # 192.168.178.101 HWR2 - module 39 Sonoff Dual R2, all-User template
     {

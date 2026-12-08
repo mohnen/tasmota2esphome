@@ -313,20 +313,23 @@ def enrich(d, auth, mq=None):
     ip = d.get("ip")
     if ip:
         for key, cmd in (("Module", "Module"), ("Template", "Template"),
-                         ("GPIOs", "GPIOs 1"), ("GPIO", "GPIO")):
+                         ("GPIOs", "GPIOs 1"), ("GPIO", "GPIO"),
+                         ("PulseTime", "PulseTime")):
             try:
                 resp[key] = tasmota_cmd(ip, cmd, auth)
             except Exception:
                 resp[key] = {}
     if mq and not resp.get("Template") and d.get("topic"):
         merged = {}
-        for r in mq.fetch(d["topic"],
-                          ("Module", "Template", "GPIOs 1", "GPIO")):
+        for r in mq.fetch(d["topic"], ("Module", "Template", "GPIOs 1",
+                                       "GPIO", "PulseTime")):
             for k in r:
                 if k == "Module":
                     merged["Module"] = r
                 elif k == "NAME":
                     merged["Template"] = r
+                elif k == "PulseTime":
+                    merged["PulseTime"] = r
                 elif k.startswith("GPIOs"):
                     merged.setdefault("GPIOs", {}).update(r)
                 elif k.startswith("GPIO"):
@@ -345,6 +348,8 @@ def enrich(d, auth, mq=None):
     d["template_name"] = t.get("NAME")
     d["gpios"] = _gpios_map(resp.get("GPIOs")) or None
     d["gpio_overrides"] = _override_map(resp.get("GPIO"))
+    d["pulsetime"] = ((resp.get("PulseTime") or {})
+                      .get("PulseTime", {}).get("Set", []))
 
 
 def write_secrets(outdir, ssid):
