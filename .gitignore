@@ -3,3 +3,5 @@ esphome-yaml/
 esphome-yaml-test/
 secrets.yaml
 *.pyc
+
+_audit_out.json
